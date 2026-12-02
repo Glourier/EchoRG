@@ -1,0 +1,1852 @@
+{
+ "virtual_nodes": {
+  "v:LA_dilated": [
+   "LA_mildly_dilated",
+   "LA_moderately_dilated",
+   "LA_severely_dilated"
+  ],
+  "v:LA_size": [
+   "LA_normal_size",
+   "LA_top_normal_size",
+   "v:LA_dilated"
+  ],
+  "v:LeftAtrium": [
+   "v:LA_size",
+   "LA_mass",
+   "LA_thrombus",
+   "LA_mobile_echodensity",
+   "LA_occlusion_device",
+   "LA_transplant_atria",
+   "LA_compression",
+   "Cor_triatriatum"
+  ],
+  "v:LV_dilated": [
+   "LV_mildly_dilated",
+   "LV_moderately_dilated",
+   "LV_severely_dilated"
+  ],
+  "v:LV_size": [
+   "LV_normal_size",
+   "LV_top_normal_size",
+   "v:LV_dilated"
+  ],
+  "v:LV_thickness_increased": [
+   "LV_thickness_mildly_increased",
+   "LV_thickness_moderately_increased",
+   "LV_thickness_severely_increased"
+  ],
+  "v:LV_thickness": [
+   "LV_thickness_normal",
+   "v:LV_thickness_increased"
+  ],
+  "v:LV_function_reduced": [
+   "LV_function_mildly_reduced",
+   "LV_function_moderately_reduced",
+   "LV_function_severely_reduced"
+  ],
+  "v:LV_systolic_function": [
+   "LV_function_hyperdynamic",
+   "LV_function_normal",
+   "v:LV_function_reduced"
+  ],
+  "v:LV_diastolic_dysfunction": [
+   "LV_diastolic_impaired_relaxation",
+   "LV_diastolic_pseudonormal",
+   "LV_diastolic_restrictive"
+  ],
+  "v:LV_diastolic_function": [
+   "LV_diastolic_normal",
+   "v:LV_diastolic_dysfunction"
+  ],
+  "v:LeftVentricle": [
+   "v:LV_size",
+   "v:LV_thickness",
+   "v:LV_systolic_function",
+   "v:LV_diastolic_function",
+   "LV_diastolic_inflow_merging",
+   "LV_diastolic_L_wave",
+   "LV_WMA",
+   "HCM",
+   "Any_LV_aneurysm",
+   "LV_pseudoaneurysm",
+   "LVOT_obstruction",
+   "LV_intracavitary_obstruction",
+   "LV_mass",
+   "LV_thrombus",
+   "LV_mobile_echodensity",
+   "LV_underfilled",
+   "LV_false_chordae",
+   "LV_upper_septal_thickening",
+   "LV_cavity_obliteration",
+   "LV_spontaneous_echo_contrast",
+   "LV_trabeculation",
+   "LV_pseudodyskinesis_inferior"
+  ],
+  "v:AV_morphology": [
+   "AV_trileaflet",
+   "AV_bicuspid",
+   "AV_quadricuspid",
+   "AV_functionally_bicuspid"
+  ],
+  "v:AS_grade": [
+   "mild_AS",
+   "mild_to_moderate_AS",
+   "moderate_AS",
+   "moderate_to_severe_AS",
+   "severe_AS",
+   "critical_AS"
+  ],
+  "v:AS_status": [
+   "no_AS",
+   "AS"
+  ],
+  "v:AR_grade": [
+   "mild_AR",
+   "mild_to_moderate_AR",
+   "moderate_AR",
+   "moderate_to_severe_AR",
+   "severe_AR",
+   "torrential_AR"
+  ],
+  "v:AR_jet": [
+   "AR_central",
+   "AR_eccentric"
+  ],
+  "v:AR_status": [
+   "no_AR",
+   "AR"
+  ],
+  "v:AV_prosthesis_seating": [
+   "AV_rocking",
+   "AV_well_seated"
+  ],
+  "v:AorticValve": [
+   "v:AV_morphology",
+   "v:AS_status",
+   "v:AR_status",
+   "AV_thickened",
+   "AV_calcified",
+   "AV_reduced_excursion",
+   "AV_prosthetic",
+   "AV_mass",
+   "AV_vegetation",
+   "AV_leaflet_perforation",
+   "AV_abscess",
+   "AV_rheumatic",
+   "AV_sclerosis",
+   "AV_Lambl",
+   "AV_early_closure",
+   "AV_thrombus",
+   "AV_flail",
+   "AV_marantic",
+   "BiV",
+   "subaortic_membrane"
+  ],
+  "v:MS_grade": [
+   "mild_MS",
+   "mild_to_moderate_MS",
+   "moderate_MS",
+   "moderate_to_severe_MS",
+   "severe_MS",
+   "critical_MS"
+  ],
+  "v:MS_status": [
+   "no_MS",
+   "MS"
+  ],
+  "v:MR_grade": [
+   "trace_MR",
+   "mild_MR",
+   "mild_to_moderate_MR",
+   "moderate_MR",
+   "moderate_to_severe_MR",
+   "severe_MR",
+   "massive_MR",
+   "torrential_MR"
+  ],
+  "v:MR_jet": [
+   "MR_central",
+   "MR_eccentric"
+  ],
+  "v:MR_timing": [
+   "MR_holosystolic",
+   "MR_late_systolic"
+  ],
+  "v:MR_status": [
+   "no_MR",
+   "MR"
+  ],
+  "v:MV_prosthesis_seating": [
+   "MV_rocking",
+   "MV_well_seated"
+  ],
+  "v:MV_thickened_grade": [
+   "MV_mildly_thickened",
+   "MV_moderately_thickened",
+   "MV_severely_thickened"
+  ],
+  "v:MV_calcified_grade": [
+   "MV_mildly_calcified",
+   "MV_moderately_calcified",
+   "MV_severely_calcified"
+  ],
+  "v:MitralValve": [
+   "v:MS_status",
+   "v:MR_status",
+   "MV_prosthetic",
+   "MV_repair",
+   "MV_thickened",
+   "MV_calcified",
+   "MV_reduced_mobility",
+   "MV_mass",
+   "MV_vegetation",
+   "MV_leaflet_perforation",
+   "MV_abscess",
+   "MV_rheumatic",
+   "MV_thrombus",
+   "MV_flail",
+   "MV_prolapse",
+   "MV_flattening",
+   "MV_myxomatous",
+   "MV_annular_dilation",
+   "MV_ruptured_chordae",
+   "MV_redundant_chordae",
+   "MV_fused_chordae",
+   "MV_anterior_elongation",
+   "MV_posterior_elongation",
+   "MV_anterior_diminutive",
+   "MV_posterior_diminutive",
+   "MV_cleft",
+   "MA_disjunction",
+   "MAC",
+   "MV_marantic",
+   "MV_subvalvular_cacification",
+   "MV_subvalvular_thickening",
+   "SAM",
+   "LV_inflow_exaggerated"
+  ],
+  "v:PulmonaryVein": [
+   "PV_flow"
+  ],
+  "v:RA_dilated": [
+   "RA_mildly_dilated",
+   "RA_moderately_dilated",
+   "RA_severely_dilated"
+  ],
+  "v:RA_size": [
+   "RA_normal_size",
+   "RA_top_normal_size",
+   "v:RA_dilated"
+  ],
+  "v:RightAtrium": [
+   "v:RA_size",
+   "RA_mass",
+   "RA_thrombus",
+   "RA_mobile_echodensity",
+   "RA_transplant_atria",
+   "Prominent_Eustachian_valve",
+   "Chiari_network",
+   "crista_terminalis",
+   "RA_pacemaker_ICD_lead",
+   "RA_catheter"
+  ],
+  "v:RV_dilated": [
+   "RV_mildly_dilated",
+   "RV_moderately_dilated",
+   "RV_severely_dilated"
+  ],
+  "v:RV_size": [
+   "RV_normal_size",
+   "RV_top_normal_size",
+   "v:RV_dilated"
+  ],
+  "v:RV_thickness_increased": [
+   "RV_thickness_mildly_increased",
+   "RV_thickness_moderately_increased",
+   "RV_thickness_severely_increased"
+  ],
+  "v:RV_thickness": [
+   "RV_thickness_normal",
+   "v:RV_thickness_increased"
+  ],
+  "v:RV_function_reduced": [
+   "RV_function_mildly_reduced",
+   "RV_function_mildly_to_moderately_reduced",
+   "RV_function_moderately_reduced",
+   "RV_function_moderately_to_severely_reduced",
+   "RV_function_severely_reduced"
+  ],
+  "v:RV_systolic_function": [
+   "RV_function_hyperdynamic",
+   "RV_function_normal",
+   "RV_function_borderline_normal",
+   "v:RV_function_reduced"
+  ],
+  "v:RightVentricle": [
+   "v:RV_size",
+   "v:RV_thickness",
+   "v:RV_systolic_function",
+   "RV_WMA",
+   "RV_mass",
+   "RV_thrombus",
+   "RV_mobile_echodensity",
+   "RV_pacemaker_ICD_lead",
+   "RV_catheter",
+   "RV_underfilled",
+   "RV_apex_forming",
+   "RV_trabeculated",
+   "RV_inflow_exaggerated",
+   "ARVD",
+   "McConnell",
+   "septal_bounce",
+   "systolic_septal_flattening_RVPO",
+   "diastolic_septal_flattening_RVVO"
+  ],
+  "v:PS_grade": [
+   "mild_PS",
+   "mild_to_moderate_PS",
+   "moderate_PS",
+   "moderate_to_severe_PS",
+   "severe_PS",
+   "critical_PS"
+  ],
+  "v:PS_status": [
+   "no_PS",
+   "PS"
+  ],
+  "v:PR_grade": [
+   "physiologic_PR",
+   "mild_PR",
+   "mild_to_moderate_PR",
+   "moderate_PR",
+   "moderate_to_severe_PR",
+   "severe_PR",
+   "torrential_PR"
+  ],
+  "v:PR_status": [
+   "no_PR",
+   "PR"
+  ],
+  "v:PV_prosthesis_seating": [
+   "PV_rocking",
+   "PV_well_seated"
+  ],
+  "v:PulmonicValve": [
+   "v:PS_status",
+   "v:PR_status",
+   "PV_prosthetic",
+   "PV_thickened",
+   "PV_calcified",
+   "PV_reduced_excursion",
+   "PV_mass",
+   "PV_vegetation",
+   "PV_leaflet_perforation",
+   "PV_abscess",
+   "PV_thrombus",
+   "PV_flail",
+   "PV_mid_systolic_notching",
+   "PV_infundibular_stenosis",
+   "PV_supravalvular_stenosis",
+   "PA_catheter"
+  ],
+  "v:TS_grade": [
+   "mild_TS",
+   "mild_to_moderate_TS",
+   "moderate_TS",
+   "moderate_to_severe_TS",
+   "severe_TS",
+   "critical_TS"
+  ],
+  "v:TS_status": [
+   "no_TS",
+   "TS"
+  ],
+  "v:TR_grade": [
+   "trace_TR",
+   "mild_TR",
+   "mild_to_moderate_TR",
+   "moderate_TR",
+   "moderate_to_severe_TR",
+   "severe_TR",
+   "massive_TR",
+   "torrential_TR"
+  ],
+  "v:TR_jet": [
+   "TR_central",
+   "TR_eccentric"
+  ],
+  "v:TR_timing": [
+   "TR_holosystolic",
+   "TR_late_systolic"
+  ],
+  "v:TR_status": [
+   "no_TR",
+   "TR"
+  ],
+  "v:TV_prosthesis_seating": [
+   "TV_rocking",
+   "TV_well_seated"
+  ],
+  "v:TricuspidValve": [
+   "v:TS_status",
+   "v:TR_status",
+   "prosthetic_TV",
+   "TV_repair",
+   "TV_reduced_mobility",
+   "TV_mass",
+   "TV_vegetation",
+   "TV_leaflet_perforation",
+   "TV_abscess",
+   "TV_rheumatic",
+   "TV_thrombus",
+   "TV_flail",
+   "Ebstein",
+   "TV_marantic",
+   "TV_atresia",
+   "TV_myxomatous",
+   "TV_prolapse",
+   "TV_flattening",
+   "TV_annular_dilation",
+   "TV_ruptured_chordae",
+   "TV_redundant_chordae",
+   "TV_fused_chordae"
+  ],
+  "v:Pericardial_effusion_size": [
+   "Pericardial_effusion_trace",
+   "Pericardial_effusion_small",
+   "Pericardial_effusion_medium",
+   "Pericardial_effusion_large"
+  ],
+  "v:Pericardium": [
+   "Pericardial_effusion",
+   "tamponade_or_impending",
+   "diastolic_collapse",
+   "pericardial_constriction",
+   "pericardial_mass",
+   "pericardial_cyst",
+   "pericardial_thickening",
+   "pericardial_calcification",
+   "congenital_absence",
+   "increased_IP_pressure"
+  ],
+  "v:Pleura_Abdomen": [
+   "pleural_effusion",
+   "ascites"
+  ],
+  "v:root_dilated": [
+   "root_mildly_dilated",
+   "root_moderately_dilated",
+   "root_severely_dilated"
+  ],
+  "v:root_size": [
+   "root_normal_size",
+   "v:root_dilated"
+  ],
+  "v:Aorta_root": [
+   "v:root_size",
+   "root_aneurysmal",
+   "root_pseudoaneurysm",
+   "root_post_surgical_changes",
+   "root_post_procedural_changes",
+   "root_atherosclerotic",
+   "root_effacement_STJ",
+   "SOV_aneurysm"
+  ],
+  "v:ascending_dilated": [
+   "ascending_mildly_dilated",
+   "ascending_moderately_dilated",
+   "ascending_severely_dilated"
+  ],
+  "v:ascending_size": [
+   "ascending_normal_size",
+   "v:ascending_dilated"
+  ],
+  "v:Aorta_ascending": [
+   "v:ascending_size",
+   "ascending_aneurysmal",
+   "ascending_pseudoaneurysm",
+   "ascending_post_surgical_changes",
+   "ascending_post_procedural_changes",
+   "ascending_atherosclerotic"
+  ],
+  "v:arch_dilated": [
+   "arch_mildly_dilated",
+   "arch_moderately_dilated",
+   "arch_severely_dilated"
+  ],
+  "v:arch_size": [
+   "arch_normal_size",
+   "v:arch_dilated"
+  ],
+  "v:Aorta_arch": [
+   "v:arch_size",
+   "arch_aneurysmal",
+   "arch_pseudoaneurysm",
+   "arch_post_surgical_changes",
+   "arch_post_procedural_changes",
+   "arch_atherosclerotic"
+  ],
+  "v:descending_dilated": [
+   "descending_mildly_dilated",
+   "descending_moderately_dilated",
+   "descending_severely_dilated"
+  ],
+  "v:descending_size": [
+   "descending_normal_size",
+   "v:descending_dilated"
+  ],
+  "v:Aorta_descending": [
+   "v:descending_size",
+   "descending_aneurysmal",
+   "descending_pseudoaneurysm",
+   "descending_post_surgical_changes",
+   "descending_post_procedural_changes",
+   "descending_atherosclerotic",
+   "holodiastolic_FR_descending"
+  ],
+  "v:abd_dilated": [
+   "abd_mildly_dilated",
+   "abd_moderately_dilated",
+   "abd_severely_dilated"
+  ],
+  "v:abd_size": [
+   "abd_normal_size",
+   "v:abd_dilated"
+  ],
+  "v:Aorta_abdominal": [
+   "v:abd_size",
+   "abd_aneurysmal",
+   "abd_pseudoaneurysm",
+   "abd_post_surgical_changes",
+   "abd_post_procedural_changes",
+   "abdominal_atherosclerotic",
+   "holodiastolic_FR_abdominal"
+  ],
+  "v:Aorta": [
+   "v:Aorta_root",
+   "v:Aorta_ascending",
+   "v:Aorta_arch",
+   "v:Aorta_descending",
+   "v:Aorta_abdominal",
+   "aortic_aneurysm",
+   "aortic_pseudoaneurysm",
+   "dissection",
+   "intramural_hematoma",
+   "PAU",
+   "coarctation",
+   "PDA"
+  ],
+  "v:InteratrialSeptum": [
+   "ASD",
+   "lipomatous_hypertrophy",
+   "IAS_closure_device"
+  ],
+  "v:VentricularSeptum": [
+   "VSD",
+   "VSD_repair"
+  ],
+  "v:IVC": [
+   "IVC_SVC_thrombus"
+  ],
+  "v:SVC": [
+   "persistent_left_SVC"
+  ],
+  "v:hepatic_vein_flow_abnormal": [
+   "hepatic_vein_flow_blunting",
+   "hepatic_vein_systolic_FR"
+  ],
+  "v:hepatic_vein_flow": [
+   "normal_hepatic_vein_flow",
+   "v:hepatic_vein_flow_abnormal"
+  ],
+  "v:Veins": [
+   "v:IVC",
+   "v:SVC",
+   "v:hepatic_vein_flow",
+   "dilated_CS",
+   "CS_pacemaker_ICD_lead"
+  ],
+  "v:Cardiomyopathy": [
+   "CMP_infiltrative",
+   "CMP_restrictive",
+   "CMP_endomyocardial_fibrosis",
+   "CMP_Takotsubo",
+   "CMP_noncompaction",
+   "CMP_eosinophilic",
+   "CMP_Chagas",
+   "CMP_peripartum"
+  ],
+  "v:Mechanical_support": [
+   "LVAD",
+   "RVAD",
+   "BiVAD",
+   "Impella",
+   "IABP",
+   "TandemHeart",
+   "ECMO"
+  ],
+  "v:Masses_and_endocarditis": [
+   "Mass",
+   "any_myxoma",
+   "Papillary_fibroelastoma",
+   "vegetation",
+   "leaflet_perforation",
+   "abscess",
+   "rheumatic",
+   "carcinoid"
+  ],
+  "v:Global": [
+   "v:Cardiomyopathy",
+   "v:Mechanical_support",
+   "v:Masses_and_endocarditis",
+   "OHT",
+   "ultrasound_contrast",
+   "PE_mentioned"
+  ],
+  "ROOT": [
+   "v:LeftAtrium",
+   "v:LeftVentricle",
+   "v:AorticValve",
+   "v:MitralValve",
+   "v:PulmonaryVein",
+   "v:RightAtrium",
+   "v:RightVentricle",
+   "v:PulmonicValve",
+   "v:TricuspidValve",
+   "v:Pericardium",
+   "v:Pleura_Abdomen",
+   "v:Aorta",
+   "v:InteratrialSeptum",
+   "v:VentricularSeptum",
+   "v:Veins",
+   "v:Global",
+   "Gender_numeric"
+  ]
+ },
+ "implications": [
+  [
+   "LA_myxoma",
+   "LA_mass"
+  ],
+  [
+   "LA_myxoma",
+   "any_myxoma"
+  ],
+  [
+   "LV_global_HK",
+   "LV_WMA"
+  ],
+  [
+   "LV_segmental_WMA",
+   "LV_WMA"
+  ],
+  [
+   "HCM_non_obstructive",
+   "HCM"
+  ],
+  [
+   "HCM_apical",
+   "HCM"
+  ],
+  [
+   "Apical_aneurysm",
+   "Any_LV_aneurysm"
+  ],
+  [
+   "LV_mass",
+   "Mass"
+  ],
+  [
+   "AV_raphe",
+   "AV_bicuspid"
+  ],
+  [
+   "AV_raphe_RL",
+   "AV_raphe"
+  ],
+  [
+   "AV_raphe_Rnon",
+   "AV_raphe"
+  ],
+  [
+   "AV_raphe_Lnon",
+   "AV_raphe"
+  ],
+  [
+   "v:AS_grade",
+   "AS"
+  ],
+  [
+   "any_LF_LG_AS",
+   "AS"
+  ],
+  [
+   "LF_LG_AS",
+   "any_LF_LG_AS"
+  ],
+  [
+   "paradoxical_LF_LG_AS",
+   "any_LF_LG_AS"
+  ],
+  [
+   "v:AR_grade",
+   "AR"
+  ],
+  [
+   "AR_anterior",
+   "AR_eccentric"
+  ],
+  [
+   "AR_posterior",
+   "AR_eccentric"
+  ],
+  [
+   "AV_mildly_thickened",
+   "AV_thickened"
+  ],
+  [
+   "AV_moderately_thickened",
+   "AV_thickened"
+  ],
+  [
+   "AV_severely_thickened",
+   "AV_thickened"
+  ],
+  [
+   "AV_mildly_calcified",
+   "AV_calcified"
+  ],
+  [
+   "AV_moderately_calcified",
+   "AV_calcified"
+  ],
+  [
+   "AV_severely_calcified",
+   "AV_calcified"
+  ],
+  [
+   "AV_mildly_reduced_excursion",
+   "AV_reduced_excursion"
+  ],
+  [
+   "AV_moderately_reduced_excursion",
+   "AV_reduced_excursion"
+  ],
+  [
+   "AV_severely_reduced_excursion",
+   "AV_reduced_excursion"
+  ],
+  [
+   "AV_TAVR",
+   "AV_prosthetic"
+  ],
+  [
+   "AV_bioprosthetic",
+   "AV_prosthetic"
+  ],
+  [
+   "AV_mechanical",
+   "AV_prosthetic"
+  ],
+  [
+   "AV_homograft",
+   "AV_prosthetic"
+  ],
+  [
+   "v:AV_prosthesis_seating",
+   "AV_prosthetic"
+  ],
+  [
+   "AV_mass",
+   "Mass"
+  ],
+  [
+   "AV_vegetation",
+   "vegetation"
+  ],
+  [
+   "AV_leaflet_perforation",
+   "leaflet_perforation"
+  ],
+  [
+   "AV_abscess",
+   "abscess"
+  ],
+  [
+   "AV_rheumatic",
+   "rheumatic"
+  ],
+  [
+   "v:MS_grade",
+   "MS"
+  ],
+  [
+   "v:MR_grade",
+   "MR"
+  ],
+  [
+   "v:MR_jet",
+   "MR"
+  ],
+  [
+   "MR_anterior",
+   "MR_eccentric"
+  ],
+  [
+   "MR_posterior",
+   "MR_eccentric"
+  ],
+  [
+   "MR_lateral",
+   "MR_eccentric"
+  ],
+  [
+   "MR_medial",
+   "MR_eccentric"
+  ],
+  [
+   "MR_anterolateral",
+   "MR_eccentric"
+  ],
+  [
+   "MR_posterolateral",
+   "MR_eccentric"
+  ],
+  [
+   "MR_anteromedial",
+   "MR_eccentric"
+  ],
+  [
+   "MR_posteromedial",
+   "MR_eccentric"
+  ],
+  [
+   "MR_wall_hugging",
+   "MR_eccentric"
+  ],
+  [
+   "v:MR_timing",
+   "MR"
+  ],
+  [
+   "MV_bioprosthetic",
+   "MV_prosthetic"
+  ],
+  [
+   "MV_mechanical",
+   "MV_prosthetic"
+  ],
+  [
+   "MV_St_Jude",
+   "MV_mechanical"
+  ],
+  [
+   "MV_tilting_disc",
+   "MV_mechanical"
+  ],
+  [
+   "MV_bileaflet",
+   "MV_mechanical"
+  ],
+  [
+   "MAVR",
+   "MV_prosthetic"
+  ],
+  [
+   "v:MV_prosthesis_seating",
+   "MV_prosthetic"
+  ],
+  [
+   "v:MV_thickened_grade",
+   "MV_thickened"
+  ],
+  [
+   "MV_thickened_anterior",
+   "MV_thickened"
+  ],
+  [
+   "MV_mildly_thickened_anterior",
+   "MV_thickened_anterior"
+  ],
+  [
+   "MV_moderately_thickened_anterior",
+   "MV_thickened_anterior"
+  ],
+  [
+   "MV_severely_thickened_anterior",
+   "MV_thickened_anterior"
+  ],
+  [
+   "MV_thickened_posterior",
+   "MV_thickened"
+  ],
+  [
+   "MV_mildly_thickened_posterior",
+   "MV_thickened_posterior"
+  ],
+  [
+   "MV_moderately_thickened_posterior",
+   "MV_thickened_posterior"
+  ],
+  [
+   "MV_severely_thickened_posterior",
+   "MV_thickened_posterior"
+  ],
+  [
+   "v:MV_calcified_grade",
+   "MV_calcified"
+  ],
+  [
+   "MV_calcified_anterior",
+   "MV_calcified"
+  ],
+  [
+   "MV_mildly_calcified_anterior",
+   "MV_calcified_anterior"
+  ],
+  [
+   "MV_moderately_calcified_anterior",
+   "MV_calcified_anterior"
+  ],
+  [
+   "MV_severely_calcified_anterior",
+   "MV_calcified_anterior"
+  ],
+  [
+   "MV_calcified_posterior",
+   "MV_calcified"
+  ],
+  [
+   "MV_mildly_calcified_posterior",
+   "MV_calcified_posterior"
+  ],
+  [
+   "MV_moderately_calcified_posterior",
+   "MV_calcified_posterior"
+  ],
+  [
+   "MV_severely_calcified_posterior",
+   "MV_calcified_posterior"
+  ],
+  [
+   "MV_reduced_mobility_anterior",
+   "MV_reduced_mobility"
+  ],
+  [
+   "MV_mild_red_mobility_anterior",
+   "MV_reduced_mobility_anterior"
+  ],
+  [
+   "MV_mod_red_mobility_anterior",
+   "MV_reduced_mobility_anterior"
+  ],
+  [
+   "MV_sev_red_mobility_anterior",
+   "MV_reduced_mobility_anterior"
+  ],
+  [
+   "MV_reduced_mobility_posterior",
+   "MV_reduced_mobility"
+  ],
+  [
+   "MV_mild_red_mobility_posterior",
+   "MV_reduced_mobility_posterior"
+  ],
+  [
+   "MV_mod_red_mobility_posterior",
+   "MV_reduced_mobility_posterior"
+  ],
+  [
+   "MV_sev_red_mobility_posterior",
+   "MV_reduced_mobility_posterior"
+  ],
+  [
+   "MV_mass",
+   "Mass"
+  ],
+  [
+   "MV_vegetation",
+   "vegetation"
+  ],
+  [
+   "MV_leaflet_perforation",
+   "leaflet_perforation"
+  ],
+  [
+   "MV_abscess",
+   "abscess"
+  ],
+  [
+   "MV_rheumatic",
+   "rheumatic"
+  ],
+  [
+   "PV_flow_blunting",
+   "PV_flow"
+  ],
+  [
+   "PV_flow_reversal",
+   "PV_flow"
+  ],
+  [
+   "RA_mass",
+   "Mass"
+  ],
+  [
+   "RV_global_HK",
+   "RV_WMA"
+  ],
+  [
+   "RV_segmental_WMA",
+   "RV_WMA"
+  ],
+  [
+   "RV_mass",
+   "Mass"
+  ],
+  [
+   "v:PS_grade",
+   "PS"
+  ],
+  [
+   "v:PR_grade",
+   "PR"
+  ],
+  [
+   "v:PV_prosthesis_seating",
+   "PV_prosthetic"
+  ],
+  [
+   "PV_mildly_thickened",
+   "PV_thickened"
+  ],
+  [
+   "PV_moderately_thickened",
+   "PV_thickened"
+  ],
+  [
+   "PV_severely_thickened",
+   "PV_thickened"
+  ],
+  [
+   "PV_mildly_calcified",
+   "PV_calcified"
+  ],
+  [
+   "PV_moderately_calcified",
+   "PV_calcified"
+  ],
+  [
+   "PV_severely_calcified",
+   "PV_calcified"
+  ],
+  [
+   "PV_mildly_reduced_excursion",
+   "PV_reduced_excursion"
+  ],
+  [
+   "PV_moderately_reduced_excursion",
+   "PV_reduced_excursion"
+  ],
+  [
+   "PV_severely_reduced_excursion",
+   "PV_reduced_excursion"
+  ],
+  [
+   "PV_mass",
+   "Mass"
+  ],
+  [
+   "PV_vegetation",
+   "vegetation"
+  ],
+  [
+   "PV_leaflet_perforation",
+   "leaflet_perforation"
+  ],
+  [
+   "PV_abscess",
+   "abscess"
+  ],
+  [
+   "v:TS_grade",
+   "TS"
+  ],
+  [
+   "v:TR_grade",
+   "TR"
+  ],
+  [
+   "v:TR_jet",
+   "TR"
+  ],
+  [
+   "TR_septal",
+   "TR_eccentric"
+  ],
+  [
+   "TR_freewall",
+   "TR_eccentric"
+  ],
+  [
+   "TR_wall_hugging",
+   "TR_eccentric"
+  ],
+  [
+   "v:TR_timing",
+   "TR"
+  ],
+  [
+   "TR_dome",
+   "TR"
+  ],
+  [
+   "incomplete_TR_envelope",
+   "TR"
+  ],
+  [
+   "TTVR",
+   "prosthetic_TV"
+  ],
+  [
+   "v:TV_prosthesis_seating",
+   "prosthetic_TV"
+  ],
+  [
+   "TV_reduced_mobility_anterior",
+   "TV_reduced_mobility"
+  ],
+  [
+   "TV_mild_red_mobility_anterior",
+   "TV_reduced_mobility_anterior"
+  ],
+  [
+   "TV_mod_red_mobility_anterior",
+   "TV_reduced_mobility_anterior"
+  ],
+  [
+   "TV_sev_red_mobility_anterior",
+   "TV_reduced_mobility_anterior"
+  ],
+  [
+   "TV_reduced_mobility_posterior",
+   "TV_reduced_mobility"
+  ],
+  [
+   "TV_mild_red_mobility_posterior",
+   "TV_reduced_mobility_posterior"
+  ],
+  [
+   "TV_mod_red_mobility_posterior",
+   "TV_reduced_mobility_posterior"
+  ],
+  [
+   "TV_sev_red_mobility_posterior",
+   "TV_reduced_mobility_posterior"
+  ],
+  [
+   "TV_reduced_mobility_septal",
+   "TV_reduced_mobility"
+  ],
+  [
+   "TV_mild_red_mobility_septal",
+   "TV_reduced_mobility_septal"
+  ],
+  [
+   "TV_mod_red_mobility_septal",
+   "TV_reduced_mobility_septal"
+  ],
+  [
+   "TV_sev_red_mobility_septal",
+   "TV_reduced_mobility_septal"
+  ],
+  [
+   "TV_mass",
+   "Mass"
+  ],
+  [
+   "TV_vegetation",
+   "vegetation"
+  ],
+  [
+   "TV_leaflet_perforation",
+   "leaflet_perforation"
+  ],
+  [
+   "TV_abscess",
+   "abscess"
+  ],
+  [
+   "TV_rheumatic",
+   "rheumatic"
+  ],
+  [
+   "v:Pericardial_effusion_size",
+   "Pericardial_effusion"
+  ],
+  [
+   "hemopericardium",
+   "Pericardial_effusion"
+  ],
+  [
+   "tamponade",
+   "tamponade_or_impending"
+  ],
+  [
+   "impending_tamponade",
+   "tamponade_or_impending"
+  ],
+  [
+   "diastolic_collapse_RV",
+   "diastolic_collapse"
+  ],
+  [
+   "diastolic_collapse_RV_mild",
+   "diastolic_collapse_RV"
+  ],
+  [
+   "diastolic_collapse_RV_moderate",
+   "diastolic_collapse_RV"
+  ],
+  [
+   "diastolic_collapse_RV_severe",
+   "diastolic_collapse_RV"
+  ],
+  [
+   "diastolic_collapse_RA",
+   "diastolic_collapse"
+  ],
+  [
+   "diastolic_collapse_RA_mild",
+   "diastolic_collapse_RA"
+  ],
+  [
+   "diastolic_collapse_RA_moderate",
+   "diastolic_collapse_RA"
+  ],
+  [
+   "diastolic_collapse_RA_severe",
+   "diastolic_collapse_RA"
+  ],
+  [
+   "effusive_constrictive",
+   "pericardial_constriction"
+  ],
+  [
+   "pericardial_mass",
+   "Mass"
+  ],
+  [
+   "pleural_effusion_left",
+   "pleural_effusion"
+  ],
+  [
+   "pleural_effusion_right",
+   "pleural_effusion"
+  ],
+  [
+   "root_pseudoaneurysm",
+   "aortic_pseudoaneurysm"
+  ],
+  [
+   "ascending_pseudoaneurysm",
+   "aortic_pseudoaneurysm"
+  ],
+  [
+   "arch_pseudoaneurysm",
+   "aortic_pseudoaneurysm"
+  ],
+  [
+   "descending_pseudoaneurysm",
+   "aortic_pseudoaneurysm"
+  ],
+  [
+   "abd_pseudoaneurysm",
+   "aortic_pseudoaneurysm"
+  ],
+  [
+   "VSD_shunt",
+   "VSD"
+  ],
+  [
+   "VSD_shunt_R_to_L",
+   "VSD_shunt"
+  ],
+  [
+   "VSD_shunt_bidirectional",
+   "VSD_shunt"
+  ],
+  [
+   "IVC_thrombus",
+   "IVC_SVC_thrombus"
+  ],
+  [
+   "SVC_thrombus",
+   "IVC_SVC_thrombus"
+  ],
+  [
+   "CMP_Fabry",
+   "CMP_infiltrative"
+  ],
+  [
+   "CMP_hemochromatosis",
+   "CMP_infiltrative"
+  ]
+ ],
+ "exclusive_groups": {
+  "v:LV_thickness": [
+   "LV_thickness_normal",
+   "v:LV_thickness_increased"
+  ],
+  "v:LV_systolic_function": [
+   "LV_function_hyperdynamic",
+   "LV_function_normal",
+   "v:LV_function_reduced"
+  ],
+  "v:LV_function_reduced": [
+   "LV_function_mildly_reduced",
+   "LV_function_moderately_reduced",
+   "LV_function_severely_reduced"
+  ],
+  "v:LV_diastolic_function": [
+   "LV_diastolic_normal",
+   "v:LV_diastolic_dysfunction"
+  ],
+  "v:AV_morphology": [
+   "AV_trileaflet",
+   "AV_bicuspid",
+   "AV_quadricuspid",
+   "AV_functionally_bicuspid"
+  ],
+  "AV_raphe": [
+   "AV_raphe_RL",
+   "AV_raphe_Rnon",
+   "AV_raphe_Lnon"
+  ],
+  "v:AS_status": [
+   "no_AS",
+   "AS"
+  ],
+  "any_LF_LG_AS": [
+   "LF_LG_AS",
+   "paradoxical_LF_LG_AS"
+  ],
+  "v:AR_status": [
+   "no_AR",
+   "AR"
+  ],
+  "AV_reduced_excursion": [
+   "AV_mildly_reduced_excursion",
+   "AV_moderately_reduced_excursion",
+   "AV_severely_reduced_excursion"
+  ],
+  "v:MS_status": [
+   "no_MS",
+   "MS"
+  ],
+  "v:MR_status": [
+   "no_MR",
+   "MR"
+  ],
+  "v:MR_timing": [
+   "MR_holosystolic",
+   "MR_late_systolic"
+  ],
+  "v:MV_prosthesis_seating": [
+   "MV_rocking",
+   "MV_well_seated"
+  ],
+  "MV_reduced_mobility_posterior": [
+   "MV_mild_red_mobility_posterior",
+   "MV_mod_red_mobility_posterior",
+   "MV_sev_red_mobility_posterior"
+  ],
+  "PV_flow": [
+   "PV_flow_blunting",
+   "PV_flow_reversal"
+  ],
+  "v:RA_size": [
+   "RA_normal_size",
+   "RA_top_normal_size",
+   "v:RA_dilated"
+  ],
+  "v:RV_thickness": [
+   "RV_thickness_normal",
+   "v:RV_thickness_increased"
+  ],
+  "v:PS_status": [
+   "no_PS",
+   "PS"
+  ],
+  "v:PR_status": [
+   "no_PR",
+   "PR"
+  ],
+  "v:PV_prosthesis_seating": [
+   "PV_rocking",
+   "PV_well_seated"
+  ],
+  "PV_thickened": [
+   "PV_mildly_thickened",
+   "PV_moderately_thickened",
+   "PV_severely_thickened"
+  ],
+  "PV_reduced_excursion": [
+   "PV_mildly_reduced_excursion",
+   "PV_moderately_reduced_excursion",
+   "PV_severely_reduced_excursion"
+  ],
+  "v:TS_status": [
+   "no_TS",
+   "TS"
+  ],
+  "v:TS_grade": [
+   "mild_TS",
+   "mild_to_moderate_TS",
+   "moderate_TS",
+   "moderate_to_severe_TS",
+   "severe_TS",
+   "critical_TS"
+  ],
+  "v:TR_status": [
+   "no_TR",
+   "TR"
+  ],
+  "v:TR_timing": [
+   "TR_holosystolic",
+   "TR_late_systolic"
+  ],
+  "v:TV_prosthesis_seating": [
+   "TV_rocking",
+   "TV_well_seated"
+  ],
+  "TV_reduced_mobility_anterior": [
+   "TV_mild_red_mobility_anterior",
+   "TV_mod_red_mobility_anterior",
+   "TV_sev_red_mobility_anterior"
+  ],
+  "TV_reduced_mobility_posterior": [
+   "TV_mild_red_mobility_posterior",
+   "TV_mod_red_mobility_posterior",
+   "TV_sev_red_mobility_posterior"
+  ],
+  "TV_reduced_mobility_septal": [
+   "TV_mild_red_mobility_septal",
+   "TV_mod_red_mobility_septal",
+   "TV_sev_red_mobility_septal"
+  ],
+  "tamponade_or_impending": [
+   "tamponade",
+   "impending_tamponade"
+  ],
+  "diastolic_collapse_RV": [
+   "diastolic_collapse_RV_mild",
+   "diastolic_collapse_RV_moderate",
+   "diastolic_collapse_RV_severe"
+  ],
+  "v:root_size": [
+   "root_normal_size",
+   "v:root_dilated"
+  ],
+  "v:root_dilated": [
+   "root_mildly_dilated",
+   "root_moderately_dilated",
+   "root_severely_dilated"
+  ],
+  "v:ascending_size": [
+   "ascending_normal_size",
+   "v:ascending_dilated"
+  ],
+  "v:ascending_dilated": [
+   "ascending_mildly_dilated",
+   "ascending_moderately_dilated",
+   "ascending_severely_dilated"
+  ],
+  "v:arch_size": [
+   "arch_normal_size",
+   "v:arch_dilated"
+  ],
+  "v:arch_dilated": [
+   "arch_mildly_dilated",
+   "arch_moderately_dilated",
+   "arch_severely_dilated"
+  ],
+  "v:descending_size": [
+   "descending_normal_size",
+   "v:descending_dilated"
+  ],
+  "v:descending_dilated": [
+   "descending_mildly_dilated",
+   "descending_moderately_dilated",
+   "descending_severely_dilated"
+  ],
+  "v:abd_size": [
+   "abd_normal_size",
+   "v:abd_dilated"
+  ],
+  "v:abd_dilated": [
+   "abd_mildly_dilated",
+   "abd_moderately_dilated",
+   "abd_severely_dilated"
+  ],
+  "VSD_shunt": [
+   "VSD_shunt_L_to_R",
+   "VSD_shunt_R_to_L",
+   "VSD_shunt_bidirectional"
+  ],
+  "v:hepatic_vein_flow_abnormal": [
+   "hepatic_vein_flow_blunting",
+   "hepatic_vein_systolic_FR"
+  ]
+ },
+ "ordinal_groups": {
+  "v:LA_size": [
+   "LA_normal_size",
+   "LA_top_normal_size",
+   "LA_mildly_dilated",
+   "LA_moderately_dilated",
+   "LA_severely_dilated"
+  ],
+  "v:LA_dilated": [
+   "LA_mildly_dilated",
+   "LA_moderately_dilated",
+   "LA_severely_dilated"
+  ],
+  "v:LV_size": [
+   "LV_normal_size",
+   "LV_top_normal_size",
+   "LV_mildly_dilated",
+   "LV_moderately_dilated",
+   "LV_severely_dilated"
+  ],
+  "v:LV_dilated": [
+   "LV_mildly_dilated",
+   "LV_moderately_dilated",
+   "LV_severely_dilated"
+  ],
+  "v:LV_thickness": [
+   "LV_thickness_normal",
+   "LV_thickness_mildly_increased",
+   "LV_thickness_moderately_increased",
+   "LV_thickness_severely_increased"
+  ],
+  "v:LV_thickness_increased": [
+   "LV_thickness_mildly_increased",
+   "LV_thickness_moderately_increased",
+   "LV_thickness_severely_increased"
+  ],
+  "v:LV_systolic_function": [
+   "LV_function_hyperdynamic",
+   "LV_function_normal",
+   "LV_function_mildly_reduced",
+   "LV_function_moderately_reduced",
+   "LV_function_severely_reduced"
+  ],
+  "v:LV_function_reduced": [
+   "LV_function_mildly_reduced",
+   "LV_function_moderately_reduced",
+   "LV_function_severely_reduced"
+  ],
+  "v:LV_diastolic_function": [
+   "LV_diastolic_normal",
+   "LV_diastolic_impaired_relaxation",
+   "LV_diastolic_pseudonormal",
+   "LV_diastolic_restrictive"
+  ],
+  "v:LV_diastolic_dysfunction": [
+   "LV_diastolic_impaired_relaxation",
+   "LV_diastolic_pseudonormal",
+   "LV_diastolic_restrictive"
+  ],
+  "v:AS_grade": [
+   "mild_AS",
+   "mild_to_moderate_AS",
+   "moderate_AS",
+   "moderate_to_severe_AS",
+   "severe_AS",
+   "critical_AS"
+  ],
+  "v:AR_grade": [
+   "mild_AR",
+   "mild_to_moderate_AR",
+   "moderate_AR",
+   "moderate_to_severe_AR",
+   "severe_AR",
+   "torrential_AR"
+  ],
+  "AV_thickened": [
+   "AV_mildly_thickened",
+   "AV_moderately_thickened",
+   "AV_severely_thickened"
+  ],
+  "AV_calcified": [
+   "AV_mildly_calcified",
+   "AV_moderately_calcified",
+   "AV_severely_calcified"
+  ],
+  "AV_reduced_excursion": [
+   "AV_mildly_reduced_excursion",
+   "AV_moderately_reduced_excursion",
+   "AV_severely_reduced_excursion"
+  ],
+  "v:MS_grade": [
+   "mild_MS",
+   "mild_to_moderate_MS",
+   "moderate_MS",
+   "moderate_to_severe_MS",
+   "severe_MS",
+   "critical_MS"
+  ],
+  "v:MR_grade": [
+   "trace_MR",
+   "mild_MR",
+   "mild_to_moderate_MR",
+   "moderate_MR",
+   "moderate_to_severe_MR",
+   "severe_MR",
+   "massive_MR",
+   "torrential_MR"
+  ],
+  "v:MV_thickened_grade": [
+   "MV_mildly_thickened",
+   "MV_moderately_thickened",
+   "MV_severely_thickened"
+  ],
+  "MV_thickened_anterior": [
+   "MV_mildly_thickened_anterior",
+   "MV_moderately_thickened_anterior",
+   "MV_severely_thickened_anterior"
+  ],
+  "MV_thickened_posterior": [
+   "MV_mildly_thickened_posterior",
+   "MV_moderately_thickened_posterior",
+   "MV_severely_thickened_posterior"
+  ],
+  "v:MV_calcified_grade": [
+   "MV_mildly_calcified",
+   "MV_moderately_calcified",
+   "MV_severely_calcified"
+  ],
+  "MV_calcified_anterior": [
+   "MV_mildly_calcified_anterior",
+   "MV_moderately_calcified_anterior",
+   "MV_severely_calcified_anterior"
+  ],
+  "MV_calcified_posterior": [
+   "MV_mildly_calcified_posterior",
+   "MV_moderately_calcified_posterior",
+   "MV_severely_calcified_posterior"
+  ],
+  "MV_reduced_mobility_anterior": [
+   "MV_mild_red_mobility_anterior",
+   "MV_mod_red_mobility_anterior",
+   "MV_sev_red_mobility_anterior"
+  ],
+  "MV_reduced_mobility_posterior": [
+   "MV_mild_red_mobility_posterior",
+   "MV_mod_red_mobility_posterior",
+   "MV_sev_red_mobility_posterior"
+  ],
+  "PV_flow": [
+   "PV_flow_blunting",
+   "PV_flow_reversal"
+  ],
+  "v:RA_size": [
+   "RA_normal_size",
+   "RA_top_normal_size",
+   "RA_mildly_dilated",
+   "RA_moderately_dilated",
+   "RA_severely_dilated"
+  ],
+  "v:RA_dilated": [
+   "RA_mildly_dilated",
+   "RA_moderately_dilated",
+   "RA_severely_dilated"
+  ],
+  "v:RV_size": [
+   "RV_normal_size",
+   "RV_top_normal_size",
+   "RV_mildly_dilated",
+   "RV_moderately_dilated",
+   "RV_severely_dilated"
+  ],
+  "v:RV_dilated": [
+   "RV_mildly_dilated",
+   "RV_moderately_dilated",
+   "RV_severely_dilated"
+  ],
+  "v:RV_thickness": [
+   "RV_thickness_normal",
+   "RV_thickness_mildly_increased",
+   "RV_thickness_moderately_increased",
+   "RV_thickness_severely_increased"
+  ],
+  "v:RV_thickness_increased": [
+   "RV_thickness_mildly_increased",
+   "RV_thickness_moderately_increased",
+   "RV_thickness_severely_increased"
+  ],
+  "v:RV_systolic_function": [
+   "RV_function_hyperdynamic",
+   "RV_function_normal",
+   "RV_function_borderline_normal",
+   "RV_function_mildly_reduced",
+   "RV_function_mildly_to_moderately_reduced",
+   "RV_function_moderately_reduced",
+   "RV_function_moderately_to_severely_reduced",
+   "RV_function_severely_reduced"
+  ],
+  "v:RV_function_reduced": [
+   "RV_function_mildly_reduced",
+   "RV_function_mildly_to_moderately_reduced",
+   "RV_function_moderately_reduced",
+   "RV_function_moderately_to_severely_reduced",
+   "RV_function_severely_reduced"
+  ],
+  "v:PS_grade": [
+   "mild_PS",
+   "mild_to_moderate_PS",
+   "moderate_PS",
+   "moderate_to_severe_PS",
+   "severe_PS",
+   "critical_PS"
+  ],
+  "v:PR_grade": [
+   "physiologic_PR",
+   "mild_PR",
+   "mild_to_moderate_PR",
+   "moderate_PR",
+   "moderate_to_severe_PR",
+   "severe_PR",
+   "torrential_PR"
+  ],
+  "PV_thickened": [
+   "PV_mildly_thickened",
+   "PV_moderately_thickened",
+   "PV_severely_thickened"
+  ],
+  "PV_calcified": [
+   "PV_mildly_calcified",
+   "PV_moderately_calcified",
+   "PV_severely_calcified"
+  ],
+  "PV_reduced_excursion": [
+   "PV_mildly_reduced_excursion",
+   "PV_moderately_reduced_excursion",
+   "PV_severely_reduced_excursion"
+  ],
+  "v:TS_grade": [
+   "mild_TS",
+   "mild_to_moderate_TS",
+   "moderate_TS",
+   "moderate_to_severe_TS",
+   "severe_TS",
+   "critical_TS"
+  ],
+  "v:TR_grade": [
+   "trace_TR",
+   "mild_TR",
+   "mild_to_moderate_TR",
+   "moderate_TR",
+   "moderate_to_severe_TR",
+   "severe_TR",
+   "massive_TR",
+   "torrential_TR"
+  ],
+  "TV_reduced_mobility_anterior": [
+   "TV_mild_red_mobility_anterior",
+   "TV_mod_red_mobility_anterior",
+   "TV_sev_red_mobility_anterior"
+  ],
+  "TV_reduced_mobility_posterior": [
+   "TV_mild_red_mobility_posterior",
+   "TV_mod_red_mobility_posterior",
+   "TV_sev_red_mobility_posterior"
+  ],
+  "TV_reduced_mobility_septal": [
+   "TV_mild_red_mobility_septal",
+   "TV_mod_red_mobility_septal",
+   "TV_sev_red_mobility_septal"
+  ],
+  "v:Pericardial_effusion_size": [
+   "Pericardial_effusion_trace",
+   "Pericardial_effusion_small",
+   "Pericardial_effusion_medium",
+   "Pericardial_effusion_large"
+  ],
+  "diastolic_collapse_RV": [
+   "diastolic_collapse_RV_mild",
+   "diastolic_collapse_RV_moderate",
+   "diastolic_collapse_RV_severe"
+  ],
+  "diastolic_collapse_RA": [
+   "diastolic_collapse_RA_mild",
+   "diastolic_collapse_RA_moderate",
+   "diastolic_collapse_RA_severe"
+  ],
+  "v:root_size": [
+   "root_normal_size",
+   "root_mildly_dilated",
+   "root_moderately_dilated",
+   "root_severely_dilated"
+  ],
+  "v:root_dilated": [
+   "root_mildly_dilated",
+   "root_moderately_dilated",
+   "root_severely_dilated"
+  ],
+  "v:ascending_size": [
+   "ascending_normal_size",
+   "ascending_mildly_dilated",
+   "ascending_moderately_dilated",
+   "ascending_severely_dilated"
+  ],
+  "v:ascending_dilated": [
+   "ascending_mildly_dilated",
+   "ascending_moderately_dilated",
+   "ascending_severely_dilated"
+  ],
+  "v:arch_size": [
+   "arch_normal_size",
+   "arch_mildly_dilated",
+   "arch_moderately_dilated",
+   "arch_severely_dilated"
+  ],
+  "v:arch_dilated": [
+   "arch_mildly_dilated",
+   "arch_moderately_dilated",
+   "arch_severely_dilated"
+  ],
+  "v:descending_size": [
+   "descending_normal_size",
+   "descending_mildly_dilated",
+   "descending_moderately_dilated",
+   "descending_severely_dilated"
+  ],
+  "v:descending_dilated": [
+   "descending_mildly_dilated",
+   "descending_moderately_dilated",
+   "descending_severely_dilated"
+  ],
+  "v:abd_size": [
+   "abd_normal_size",
+   "abd_mildly_dilated",
+   "abd_moderately_dilated",
+   "abd_severely_dilated"
+  ],
+  "v:abd_dilated": [
+   "abd_mildly_dilated",
+   "abd_moderately_dilated",
+   "abd_severely_dilated"
+  ],
+  "v:hepatic_vein_flow": [
+   "normal_hepatic_vein_flow",
+   "hepatic_vein_flow_blunting",
+   "hepatic_vein_systolic_FR"
+  ],
+  "v:hepatic_vein_flow_abnormal": [
+   "hepatic_vein_flow_blunting",
+   "hepatic_vein_systolic_FR"
+  ]
+ }
+}

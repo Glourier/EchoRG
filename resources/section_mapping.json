@@ -1,0 +1,14 @@
+{
+    "LeftAtrium": "Left Atrium",
+    "LeftVentricle": "Left Ventricle",
+    "AorticValve": "Aortic Valve",
+    "MitralValve": "Mitral Valve",
+    "RightAtrium": "Right Atrium",
+    "RightVentricle": "Right Ventricle",
+    "PulmonicValve": "Pulmonic Valve",
+    "TricuspidValve": "Tricuspid Valve",
+    "Pericardium": "Pericardium",
+    "Aorta": "Aorta",
+    "IASeptum": "Interatrial Septum",
+    "IVC_SVC_Misc": "IVC / SVC / Miscellaneous"
+  }

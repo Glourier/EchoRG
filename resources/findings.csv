@@ -1,0 +1,605 @@
+task,task_type,section,display_name,phrase,unit,in_report
+Cor_triatriatum,binary,Left Atrium,Cor triatriatum,Cor triatriatum,,1
+LA_compression,binary,Left Atrium,LA compression,left atrium compression,,1
+LA_mass,binary,Left Atrium,LA mass,left atrium mass,,1
+LA_mildly_dilated,binary,Left Atrium,LA mildly dilated,left atrium mildly dilated,,1
+LA_mobile_echodensity,binary,Left Atrium,LA mobile echodensity,left atrium mobile echodensity,,1
+LA_moderately_dilated,binary,Left Atrium,LA moderately dilated,left atrium moderately dilated,,1
+LA_myxoma,binary,Left Atrium,LA myxoma,left atrium myxoma,,1
+LA_normal_size,binary,Left Atrium,LA normal size,left atrium normal size,,1
+LA_not_well_seen,binary,Left Atrium,LA not well seen,left atrium not well seen,,1
+LA_occlusion_device,binary,Left Atrium,LA occlusion device,left atrium occlusion device,,1
+LA_severely_dilated,binary,Left Atrium,LA severely dilated,left atrium severely dilated,,1
+LA_thrombus,binary,Left Atrium,LA thrombus,left atrium thrombus,,1
+LA_top_normal_size,binary,Left Atrium,LA top normal size,left atrium top normal size,,1
+LA_transplant_atria,binary,Left Atrium,LA transplant atria,left atrium transplant atria,,1
+PV_flow,binary,Left Atrium,PV flow,pulmonic valve flow,,1
+PV_flow_blunting,binary,Left Atrium,PV flow blunting,pulmonic valve flow blunting,,1
+PV_flow_reversal,binary,Left Atrium,PV flow reversal,pulmonic valve flow reversal,,1
+ASH,binary,Left Ventricle,ASH,asymmetric septal hypertrophy,,1
+Any_LV_aneurysm,binary,Left Ventricle,Any LV aneurysm,Any left ventricle aneurysm,,1
+Apical_aneurysm,binary,Left Ventricle,Apical aneurysm,Apical aneurysm,,1
+HCM,binary,Left Ventricle,HCM,hypertrophic cardiomyopathy,,1
+HCM_apical,binary,Left Ventricle,HCM apical,hypertrophic cardiomyopathy apical,,1
+HCM_non_obstructive,binary,Left Ventricle,HCM non obstructive,hypertrophic cardiomyopathy non obstructive,,1
+LVOT_obstruction,binary,Left Ventricle,LVOT obstruction,left ventricular outflow tract obstruction,,1
+LV_WMA,binary,Left Ventricle,LV WMA,left ventricle wall motion abnormality,,1
+LV_cavity_obliteration,binary,Left Ventricle,LV cavity obliteration,left ventricle cavity obliteration,,1
+LV_diastolic_L_wave,binary,Left Ventricle,LV diastolic L wave,left ventricle diastolic L wave,,1
+LV_diastolic_impaired_relaxation,binary,Left Ventricle,LV diastolic impaired relaxation,left ventricle diastolic impaired relaxation,,1
+LV_diastolic_inflow_merging,binary,Left Ventricle,LV diastolic inflow merging,left ventricle diastolic inflow merging,,1
+LV_diastolic_normal,binary,Left Ventricle,LV diastolic normal,left ventricle diastolic normal,,1
+LV_diastolic_pseudonormal,binary,Left Ventricle,LV diastolic pseudonormal,left ventricle diastolic pseudonormal,,1
+LV_diastolic_restrictive,binary,Left Ventricle,LV diastolic restrictive,left ventricle diastolic restrictive,,1
+LV_false_chordae,binary,Left Ventricle,LV false chordae,left ventricle false chordae,,1
+LV_function_hyperdynamic,binary,Left Ventricle,LV function hyperdynamic,left ventricle function hyperdynamic,,1
+LV_function_mildly_reduced,binary,Left Ventricle,LV function mildly reduced,left ventricle function mildly reduced,,1
+LV_function_moderately_reduced,binary,Left Ventricle,LV function moderately reduced,left ventricle function moderately reduced,,1
+LV_function_normal,binary,Left Ventricle,LV function normal,left ventricle function normal,,1
+LV_function_severely_reduced,binary,Left Ventricle,LV function severely reduced,left ventricle function severely reduced,,1
+LV_global_HK,binary,Left Ventricle,LV global HK,left ventricle global hypokinesis,,1
+LV_intracavitary_obstruction,binary,Left Ventricle,LV intracavitary obstruction,left ventricle intracavitary obstruction,,1
+LV_mass,binary,Left Ventricle,LV mass,left ventricle mass,,1
+LV_mildly_dilated,binary,Left Ventricle,LV mildly dilated,left ventricle mildly dilated,,1
+LV_mobile_echodensity,binary,Left Ventricle,LV mobile echodensity,left ventricle mobile echodensity,,1
+LV_moderately_dilated,binary,Left Ventricle,LV moderately dilated,left ventricle moderately dilated,,1
+LV_normal_size,binary,Left Ventricle,LV normal size,left ventricle normal size,,1
+LV_not_well_seen,binary,Left Ventricle,LV not well seen,left ventricle not well seen,,1
+LV_pseudoaneurysm,binary,Left Ventricle,LV pseudoaneurysm,left ventricle pseudoaneurysm,,1
+LV_pseudodyskinesis_inferior,binary,Left Ventricle,LV pseudodyskinesis inferior,left ventricle pseudodyskinesis inferior,,1
+LV_segmental_WMA,binary,Left Ventricle,LV segmental WMA,left ventricle segmental wall motion abnormality,,1
+LV_severely_dilated,binary,Left Ventricle,LV severely dilated,left ventricle severely dilated,,1
+LV_spontaneous_echo_contrast,binary,Left Ventricle,LV spontaneous echo contrast,left ventricle spontaneous echo contrast,,1
+LV_thickness_mildly_increased,binary,Left Ventricle,LV thickness mildly increased,left ventricle thickness mildly increased,,1
+LV_thickness_moderately_increased,binary,Left Ventricle,LV thickness moderately increased,left ventricle thickness moderately increased,,1
+LV_thickness_normal,binary,Left Ventricle,LV thickness normal,left ventricle thickness normal,,1
+LV_thickness_severely_increased,binary,Left Ventricle,LV thickness severely increased,left ventricle thickness severely increased,,1
+LV_thrombus,binary,Left Ventricle,LV thrombus,left ventricle thrombus,,1
+LV_top_normal_size,binary,Left Ventricle,LV top normal size,left ventricle top normal size,,1
+LV_trabeculation,binary,Left Ventricle,LV trabeculation,left ventricle trabeculation,,1
+LV_underfilled,binary,Left Ventricle,LV underfilled,left ventricle underfilled,,1
+LV_upper_septal_thickening,binary,Left Ventricle,LV upper septal thickening,left ventricle upper septal thickening,,1
+VSD,binary,Left Ventricle,VSD,ventricular septal defect,,1
+VSD_repair,binary,Left Ventricle,VSD repair,ventricular septal defect repair,,1
+VSD_shunt,binary,Left Ventricle,VSD shunt,ventricular septal defect shunt,,1
+VSD_shunt_L_to_R,binary,Left Ventricle,VSD shunt L to R,ventricular septal defect shunt L to R,,1
+VSD_shunt_R_to_L,binary,Left Ventricle,VSD shunt R to L,ventricular septal defect shunt R to L,,1
+VSD_shunt_bidirectional,binary,Left Ventricle,VSD shunt bidirectional,ventricular septal defect shunt bidirectional,,1
+AR,binary,Aortic Valve,AR,aortic regurgitation,,1
+AR_anterior,binary,Aortic Valve,AR anterior,aortic regurgitation anterior,,1
+AR_central,binary,Aortic Valve,AR central,aortic regurgitation central,,1
+AR_eccentric,binary,Aortic Valve,AR eccentric,aortic regurgitation eccentric,,1
+AR_posterior,binary,Aortic Valve,AR posterior,aortic regurgitation posterior,,1
+AS,binary,Aortic Valve,AS,aortic stenosis,,1
+AV_Lambl,binary,Aortic Valve,AV Lambl,aortic valve Lambl,,1
+AV_TAVR,binary,Aortic Valve,AV TAVR,aortic valve transcatheter aortic valve replacement,,1
+AV_abscess,binary,Aortic Valve,AV abscess,aortic valve abscess,,1
+AV_bicuspid,binary,Aortic Valve,AV bicuspid,aortic valve bicuspid,,1
+AV_bioprosthetic,binary,Aortic Valve,AV bioprosthetic,aortic valve bioprosthetic,,1
+AV_calcified,binary,Aortic Valve,AV calcified,aortic valve calcified,,1
+AV_early_closure,binary,Aortic Valve,AV early closure,aortic valve early closure,,1
+AV_flail,binary,Aortic Valve,AV flail,aortic valve flail,,1
+AV_functionally_bicuspid,binary,Aortic Valve,AV functionally bicuspid,aortic valve functionally bicuspid,,1
+AV_homograft,binary,Aortic Valve,AV homograft,aortic valve homograft,,1
+AV_leaflet_perforation,binary,Aortic Valve,AV leaflet perforation,aortic valve leaflet perforation,,1
+AV_marantic,binary,Aortic Valve,AV marantic,aortic valve marantic,,1
+AV_mass,binary,Aortic Valve,AV mass,aortic valve mass,,1
+AV_mechanical,binary,Aortic Valve,AV mechanical,aortic valve mechanical,,1
+AV_mildly_calcified,binary,Aortic Valve,AV mildly calcified,aortic valve mildly calcified,,1
+AV_mildly_reduced_excursion,binary,Aortic Valve,AV mildly reduced excursion,aortic valve mildly reduced excursion,,1
+AV_mildly_thickened,binary,Aortic Valve,AV mildly thickened,aortic valve mildly thickened,,1
+AV_moderately_calcified,binary,Aortic Valve,AV moderately calcified,aortic valve moderately calcified,,1
+AV_moderately_reduced_excursion,binary,Aortic Valve,AV moderately reduced excursion,aortic valve moderately reduced excursion,,1
+AV_moderately_thickened,binary,Aortic Valve,AV moderately thickened,aortic valve moderately thickened,,1
+AV_not_well_seen,binary,Aortic Valve,AV not well seen,aortic valve not well seen,,1
+AV_prosthetic,binary,Aortic Valve,AV prosthetic,aortic valve prosthetic,,1
+AV_quadricuspid,binary,Aortic Valve,AV quadricuspid,aortic valve quadricuspid,,1
+AV_raphe,binary,Aortic Valve,AV raphe,aortic valve raphe,,1
+AV_raphe_Lnon,binary,Aortic Valve,AV raphe Lnon,aortic valve raphe Lnon,,1
+AV_raphe_RL,binary,Aortic Valve,AV raphe RL,aortic valve raphe RL,,1
+AV_raphe_Rnon,binary,Aortic Valve,AV raphe Rnon,aortic valve raphe Rnon,,1
+AV_reduced_excursion,binary,Aortic Valve,AV reduced excursion,aortic valve reduced excursion,,1
+AV_rheumatic,binary,Aortic Valve,AV rheumatic,aortic valve rheumatic,,1
+AV_rocking,binary,Aortic Valve,AV rocking,aortic valve rocking,,1
+AV_sclerosis,binary,Aortic Valve,AV sclerosis,aortic valve sclerosis,,1
+AV_severely_calcified,binary,Aortic Valve,AV severely calcified,aortic valve severely calcified,,1
+AV_severely_reduced_excursion,binary,Aortic Valve,AV severely reduced excursion,aortic valve severely reduced excursion,,1
+AV_severely_thickened,binary,Aortic Valve,AV severely thickened,aortic valve severely thickened,,1
+AV_thickened,binary,Aortic Valve,AV thickened,aortic valve thickened,,1
+AV_thrombus,binary,Aortic Valve,AV thrombus,aortic valve thrombus,,1
+AV_trileaflet,binary,Aortic Valve,AV trileaflet,aortic valve trileaflet,,1
+AV_vegetation,binary,Aortic Valve,AV vegetation,aortic valve vegetation,,1
+AV_well_seated,binary,Aortic Valve,AV well seated,aortic valve well seated,,1
+BiV,binary,Aortic Valve,Bi V,Bi V,,1
+LF_LG_AS,binary,Aortic Valve,LF LG AS,low-flow low-gradient aortic stenosis,,1
+any_LF_LG_AS,binary,Aortic Valve,any LF LG AS,any low-flow low-gradient aortic stenosis,,1
+critical_AS,binary,Aortic Valve,critical AS,critical aortic stenosis,,1
+mild_AR,binary,Aortic Valve,mild AR,mild aortic regurgitation,,1
+mild_AS,binary,Aortic Valve,mild AS,mild aortic stenosis,,1
+mild_to_moderate_AR,binary,Aortic Valve,mild to moderate AR,mild to moderate aortic regurgitation,,1
+mild_to_moderate_AS,binary,Aortic Valve,mild to moderate AS,mild to moderate aortic stenosis,,1
+moderate_AR,binary,Aortic Valve,moderate AR,moderate aortic regurgitation,,1
+moderate_AS,binary,Aortic Valve,moderate AS,moderate aortic stenosis,,1
+moderate_to_severe_AR,binary,Aortic Valve,moderate to severe AR,moderate to severe aortic regurgitation,,1
+moderate_to_severe_AS,binary,Aortic Valve,moderate to severe AS,moderate to severe aortic stenosis,,1
+no_AR,binary,Aortic Valve,no AR,no aortic regurgitation,,1
+no_AS,binary,Aortic Valve,no AS,no aortic stenosis,,1
+paradoxical_LF_LG_AS,binary,Aortic Valve,paradoxical LF LG AS,paradoxical low-flow low-gradient aortic stenosis,,1
+severe_AR,binary,Aortic Valve,severe AR,severe aortic regurgitation,,1
+severe_AS,binary,Aortic Valve,severe AS,severe aortic stenosis,,1
+subaortic_membrane,binary,Aortic Valve,subaortic membrane,subaortic membrane,,1
+torrential_AR,binary,Aortic Valve,torrential AR,torrential aortic regurgitation,,1
+LV_inflow_exaggerated,binary,Mitral Valve,LV inflow exaggerated,left ventricle inflow exaggerated,,1
+MAC,binary,Mitral Valve,MAC,mitral annular calcification,,1
+MAVR,binary,Mitral Valve,MAVR,mitral and aortic valve replacement,,1
+MA_disjunction,binary,Mitral Valve,MA disjunction,MA disjunction,,1
+MR,binary,Mitral Valve,MR,mitral regurgitation,,1
+MR_anterior,binary,Mitral Valve,MR anterior,mitral regurgitation anterior,,1
+MR_anterolateral,binary,Mitral Valve,MR anterolateral,mitral regurgitation anterolateral,,1
+MR_anteromedial,binary,Mitral Valve,MR anteromedial,mitral regurgitation anteromedial,,1
+MR_central,binary,Mitral Valve,MR central,mitral regurgitation central,,1
+MR_eccentric,binary,Mitral Valve,MR eccentric,mitral regurgitation eccentric,,1
+MR_holosystolic,binary,Mitral Valve,MR holosystolic,mitral regurgitation holosystolic,,1
+MR_late_systolic,binary,Mitral Valve,MR late systolic,mitral regurgitation late systolic,,1
+MR_lateral,binary,Mitral Valve,MR lateral,mitral regurgitation lateral,,1
+MR_medial,binary,Mitral Valve,MR medial,mitral regurgitation medial,,1
+MR_posterior,binary,Mitral Valve,MR posterior,mitral regurgitation posterior,,1
+MR_posterolateral,binary,Mitral Valve,MR posterolateral,mitral regurgitation posterolateral,,1
+MR_posteromedial,binary,Mitral Valve,MR posteromedial,mitral regurgitation posteromedial,,1
+MR_wall_hugging,binary,Mitral Valve,MR wall hugging,mitral regurgitation wall hugging,,1
+MS,binary,Mitral Valve,MS,mitral stenosis,,1
+MV_St_Jude,binary,Mitral Valve,MV St Jude,mitral valve St Jude,,1
+MV_abscess,binary,Mitral Valve,MV abscess,mitral valve abscess,,1
+MV_annular_dilation,binary,Mitral Valve,MV annular dilation,mitral valve annular dilation,,1
+MV_annuloplasty,binary,Mitral Valve,MV annuloplasty,mitral valve annuloplasty,,1
+MV_anterior_diminutive,binary,Mitral Valve,MV anterior diminutive,mitral valve anterior diminutive,,1
+MV_anterior_elongation,binary,Mitral Valve,MV anterior elongation,mitral valve anterior elongation,,1
+MV_bileaflet,binary,Mitral Valve,MV bileaflet,mitral valve bileaflet,,1
+MV_bioprosthetic,binary,Mitral Valve,MV bioprosthetic,mitral valve bioprosthetic,,1
+MV_calcified,binary,Mitral Valve,MV calcified,mitral valve calcified,,1
+MV_calcified_anterior,binary,Mitral Valve,MV calcified anterior,mitral valve calcified anterior,,1
+MV_calcified_posterior,binary,Mitral Valve,MV calcified posterior,mitral valve calcified posterior,,1
+MV_cleft,binary,Mitral Valve,MV cleft,mitral valve cleft,,1
+MV_flail,binary,Mitral Valve,MV flail,mitral valve flail,,1
+MV_flattening,binary,Mitral Valve,MV flattening,mitral valve flattening,,1
+MV_fused_chordae,binary,Mitral Valve,MV fused chordae,mitral valve fused chordae,,1
+MV_leaflet_perforation,binary,Mitral Valve,MV leaflet perforation,mitral valve leaflet perforation,,1
+MV_marantic,binary,Mitral Valve,MV marantic,mitral valve marantic,,1
+MV_mass,binary,Mitral Valve,MV mass,mitral valve mass,,1
+MV_mechanical,binary,Mitral Valve,MV mechanical,mitral valve mechanical,,1
+MV_mild_red_mobility_anterior,binary,Mitral Valve,MV mild red mobility anterior,mitral valve mild red mobility anterior,,1
+MV_mild_red_mobility_posterior,binary,Mitral Valve,MV mild red mobility posterior,mitral valve mild red mobility posterior,,1
+MV_mildly_calcified,binary,Mitral Valve,MV mildly calcified,mitral valve mildly calcified,,1
+MV_mildly_calcified_anterior,binary,Mitral Valve,MV mildly calcified anterior,mitral valve mildly calcified anterior,,1
+MV_mildly_calcified_posterior,binary,Mitral Valve,MV mildly calcified posterior,mitral valve mildly calcified posterior,,1
+MV_mildly_thickened,binary,Mitral Valve,MV mildly thickened,mitral valve mildly thickened,,1
+MV_mildly_thickened_anterior,binary,Mitral Valve,MV mildly thickened anterior,mitral valve mildly thickened anterior,,1
+MV_mildly_thickened_posterior,binary,Mitral Valve,MV mildly thickened posterior,mitral valve mildly thickened posterior,,1
+MV_mod_red_mobility_anterior,binary,Mitral Valve,MV mod red mobility anterior,mitral valve mod red mobility anterior,,1
+MV_mod_red_mobility_posterior,binary,Mitral Valve,MV mod red mobility posterior,mitral valve mod red mobility posterior,,1
+MV_moderately_calcified,binary,Mitral Valve,MV moderately calcified,mitral valve moderately calcified,,1
+MV_moderately_calcified_anterior,binary,Mitral Valve,MV moderately calcified anterior,mitral valve moderately calcified anterior,,1
+MV_moderately_calcified_posterior,binary,Mitral Valve,MV moderately calcified posterior,mitral valve moderately calcified posterior,,1
+MV_moderately_thickened,binary,Mitral Valve,MV moderately thickened,mitral valve moderately thickened,,1
+MV_moderately_thickened_anterior,binary,Mitral Valve,MV moderately thickened anterior,mitral valve moderately thickened anterior,,1
+MV_moderately_thickened_posterior,binary,Mitral Valve,MV moderately thickened posterior,mitral valve moderately thickened posterior,,1
+MV_myxomatous,binary,Mitral Valve,MV myxomatous,mitral valve myxomatous,,1
+MV_not_well_seen,binary,Mitral Valve,MV not well seen,mitral valve not well seen,,1
+MV_posterior_diminutive,binary,Mitral Valve,MV posterior diminutive,mitral valve posterior diminutive,,1
+MV_posterior_elongation,binary,Mitral Valve,MV posterior elongation,mitral valve posterior elongation,,1
+MV_prolapse,binary,Mitral Valve,MV prolapse,mitral valve prolapse,,1
+MV_prosthetic,binary,Mitral Valve,MV prosthetic,mitral valve prosthetic,,1
+MV_reduced_mobility,binary,Mitral Valve,MV reduced mobility,mitral valve reduced mobility,,1
+MV_reduced_mobility_anterior,binary,Mitral Valve,MV reduced mobility anterior,mitral valve reduced mobility anterior,,1
+MV_reduced_mobility_posterior,binary,Mitral Valve,MV reduced mobility posterior,mitral valve reduced mobility posterior,,1
+MV_redundant_chordae,binary,Mitral Valve,MV redundant chordae,mitral valve redundant chordae,,1
+MV_repair,binary,Mitral Valve,MV repair,mitral valve repair,,1
+MV_rheumatic,binary,Mitral Valve,MV rheumatic,mitral valve rheumatic,,1
+MV_rocking,binary,Mitral Valve,MV rocking,mitral valve rocking,,1
+MV_ruptured_chordae,binary,Mitral Valve,MV ruptured chordae,mitral valve ruptured chordae,,1
+MV_sev_red_mobility_anterior,binary,Mitral Valve,MV sev red mobility anterior,mitral valve sev red mobility anterior,,1
+MV_sev_red_mobility_posterior,binary,Mitral Valve,MV sev red mobility posterior,mitral valve sev red mobility posterior,,1
+MV_severely_calcified,binary,Mitral Valve,MV severely calcified,mitral valve severely calcified,,1
+MV_severely_calcified_anterior,binary,Mitral Valve,MV severely calcified anterior,mitral valve severely calcified anterior,,1
+MV_severely_calcified_posterior,binary,Mitral Valve,MV severely calcified posterior,mitral valve severely calcified posterior,,1
+MV_severely_thickened,binary,Mitral Valve,MV severely thickened,mitral valve severely thickened,,1
+MV_severely_thickened_anterior,binary,Mitral Valve,MV severely thickened anterior,mitral valve severely thickened anterior,,1
+MV_severely_thickened_posterior,binary,Mitral Valve,MV severely thickened posterior,mitral valve severely thickened posterior,,1
+MV_subvalvular_cacification,binary,Mitral Valve,MV subvalvular cacification,mitral valve subvalvular cacification,,1
+MV_subvalvular_thickening,binary,Mitral Valve,MV subvalvular thickening,mitral valve subvalvular thickening,,1
+MV_thickened,binary,Mitral Valve,MV thickened,mitral valve thickened,,1
+MV_thickened_anterior,binary,Mitral Valve,MV thickened anterior,mitral valve thickened anterior,,1
+MV_thickened_posterior,binary,Mitral Valve,MV thickened posterior,mitral valve thickened posterior,,1
+MV_thrombus,binary,Mitral Valve,MV thrombus,mitral valve thrombus,,1
+MV_tilting_disc,binary,Mitral Valve,MV tilting disc,mitral valve tilting disc,,1
+MV_vegetation,binary,Mitral Valve,MV vegetation,mitral valve vegetation,,1
+MV_well_seated,binary,Mitral Valve,MV well seated,mitral valve well seated,,1
+SAM,binary,Mitral Valve,SAM,systolic anterior motion,,1
+critical_MS,binary,Mitral Valve,critical MS,critical mitral stenosis,,1
+massive_MR,binary,Mitral Valve,massive MR,massive mitral regurgitation,,1
+mild_MR,binary,Mitral Valve,mild MR,mild mitral regurgitation,,1
+mild_MS,binary,Mitral Valve,mild MS,mild mitral stenosis,,1
+mild_to_moderate_MR,binary,Mitral Valve,mild to moderate MR,mild to moderate mitral regurgitation,,1
+mild_to_moderate_MS,binary,Mitral Valve,mild to moderate MS,mild to moderate mitral stenosis,,1
+moderate_MR,binary,Mitral Valve,moderate MR,moderate mitral regurgitation,,1
+moderate_MS,binary,Mitral Valve,moderate MS,moderate mitral stenosis,,1
+moderate_to_severe_MR,binary,Mitral Valve,moderate to severe MR,moderate to severe mitral regurgitation,,1
+moderate_to_severe_MS,binary,Mitral Valve,moderate to severe MS,moderate to severe mitral stenosis,,1
+no_MR,binary,Mitral Valve,no MR,no mitral regurgitation,,1
+no_MS,binary,Mitral Valve,no MS,no mitral stenosis,,1
+severe_MR,binary,Mitral Valve,severe MR,severe mitral regurgitation,,1
+severe_MS,binary,Mitral Valve,severe MS,severe mitral stenosis,,1
+torrential_MR,binary,Mitral Valve,torrential MR,torrential mitral regurgitation,,1
+trace_MR,binary,Mitral Valve,trace MR,trace mitral regurgitation,,1
+Chiari_network,binary,Right Atrium,Chiari network,Chiari network,,1
+Prominent_Eustachian_valve,binary,Right Atrium,Prominent Eustachian valve,Prominent Eustachian valve,,1
+RA_catheter,binary,Right Atrium,RA catheter,right atrium catheter,,1
+RA_mass,binary,Right Atrium,RA mass,right atrium mass,,1
+RA_mildly_dilated,binary,Right Atrium,RA mildly dilated,right atrium mildly dilated,,1
+RA_mobile_echodensity,binary,Right Atrium,RA mobile echodensity,right atrium mobile echodensity,,1
+RA_moderately_dilated,binary,Right Atrium,RA moderately dilated,right atrium moderately dilated,,1
+RA_normal_size,binary,Right Atrium,RA normal size,right atrium normal size,,1
+RA_not_well_seen,binary,Right Atrium,RA not well seen,right atrium not well seen,,1
+RA_pacemaker_ICD_lead,binary,Right Atrium,RA pacemaker ICD lead,right atrium pacemaker implantable cardioverter-defibrillator lead,,1
+RA_severely_dilated,binary,Right Atrium,RA severely dilated,right atrium severely dilated,,1
+RA_thrombus,binary,Right Atrium,RA thrombus,right atrium thrombus,,1
+RA_top_normal_size,binary,Right Atrium,RA top normal size,right atrium top normal size,,1
+RA_transplant_atria,binary,Right Atrium,RA transplant atria,right atrium transplant atria,,1
+crista_terminalis,binary,Right Atrium,crista terminalis,crista terminalis,,1
+ARVD,binary,Right Ventricle,ARVD,ARVD,,1
+McConnell,binary,Right Ventricle,Mc Connell,Mc Connell,,1
+RV_WMA,binary,Right Ventricle,RV WMA,right ventricle wall motion abnormality,,1
+RV_apex_forming,binary,Right Ventricle,RV apex forming,right ventricle apex forming,,1
+RV_catheter,binary,Right Ventricle,RV catheter,right ventricle catheter,,1
+RV_function_borderline_normal,binary,Right Ventricle,RV function borderline normal,right ventricle function borderline normal,,1
+RV_function_hyperdynamic,binary,Right Ventricle,RV function hyperdynamic,right ventricle function hyperdynamic,,1
+RV_function_mildly_reduced,binary,Right Ventricle,RV function mildly reduced,right ventricle function mildly reduced,,1
+RV_function_mildly_to_moderately_reduced,binary,Right Ventricle,RV function mildly to moderately reduced,right ventricle function mildly to moderately reduced,,1
+RV_function_moderately_reduced,binary,Right Ventricle,RV function moderately reduced,right ventricle function moderately reduced,,1
+RV_function_moderately_to_severely_reduced,binary,Right Ventricle,RV function moderately to severely reduced,right ventricle function moderately to severely reduced,,1
+RV_function_normal,binary,Right Ventricle,RV function normal,right ventricle function normal,,1
+RV_function_severely_reduced,binary,Right Ventricle,RV function severely reduced,right ventricle function severely reduced,,1
+RV_global_HK,binary,Right Ventricle,RV global HK,right ventricle global hypokinesis,,1
+RV_inflow_exaggerated,binary,Right Ventricle,RV inflow exaggerated,right ventricle inflow exaggerated,,1
+RV_mass,binary,Right Ventricle,RV mass,right ventricle mass,,1
+RV_mildly_dilated,binary,Right Ventricle,RV mildly dilated,right ventricle mildly dilated,,1
+RV_mobile_echodensity,binary,Right Ventricle,RV mobile echodensity,right ventricle mobile echodensity,,1
+RV_moderately_dilated,binary,Right Ventricle,RV moderately dilated,right ventricle moderately dilated,,1
+RV_normal_size,binary,Right Ventricle,RV normal size,right ventricle normal size,,1
+RV_not_well_seen,binary,Right Ventricle,RV not well seen,right ventricle not well seen,,1
+RV_pacemaker_ICD_lead,binary,Right Ventricle,RV pacemaker ICD lead,right ventricle pacemaker implantable cardioverter-defibrillator lead,,1
+RV_segmental_WMA,binary,Right Ventricle,RV segmental WMA,right ventricle segmental wall motion abnormality,,1
+RV_severely_dilated,binary,Right Ventricle,RV severely dilated,right ventricle severely dilated,,1
+RV_thickness_mildly_increased,binary,Right Ventricle,RV thickness mildly increased,right ventricle thickness mildly increased,,1
+RV_thickness_moderately_increased,binary,Right Ventricle,RV thickness moderately increased,right ventricle thickness moderately increased,,1
+RV_thickness_normal,binary,Right Ventricle,RV thickness normal,right ventricle thickness normal,,1
+RV_thickness_severely_increased,binary,Right Ventricle,RV thickness severely increased,right ventricle thickness severely increased,,1
+RV_thrombus,binary,Right Ventricle,RV thrombus,right ventricle thrombus,,1
+RV_top_normal_size,binary,Right Ventricle,RV top normal size,right ventricle top normal size,,1
+RV_trabeculated,binary,Right Ventricle,RV trabeculated,right ventricle trabeculated,,1
+RV_underfilled,binary,Right Ventricle,RV underfilled,right ventricle underfilled,,1
+diastolic_septal_flattening_RVVO,binary,Right Ventricle,diastolic septal flattening RVVO,diastolic septal flattening RVVO,,1
+septal_bounce,binary,Right Ventricle,septal bounce,septal bounce,,1
+systolic_septal_flattening_RVPO,binary,Right Ventricle,systolic septal flattening RVPO,systolic septal flattening RVPO,,1
+PA_catheter,binary,Pulmonic Valve,PA catheter,pulmonary artery catheter,,1
+PR,binary,Pulmonic Valve,PR,pulmonic regurgitation,,1
+PS,binary,Pulmonic Valve,PS,pulmonic stenosis,,1
+PV_abscess,binary,Pulmonic Valve,PV abscess,pulmonic valve abscess,,1
+PV_calcified,binary,Pulmonic Valve,PV calcified,pulmonic valve calcified,,1
+PV_flail,binary,Pulmonic Valve,PV flail,pulmonic valve flail,,1
+PV_infundibular_stenosis,binary,Pulmonic Valve,PV infundibular stenosis,pulmonic valve infundibular stenosis,,1
+PV_leaflet_perforation,binary,Pulmonic Valve,PV leaflet perforation,pulmonic valve leaflet perforation,,1
+PV_mass,binary,Pulmonic Valve,PV mass,pulmonic valve mass,,1
+PV_mid_systolic_notching,binary,Pulmonic Valve,PV mid systolic notching,pulmonic valve mid systolic notching,,1
+PV_mildly_calcified,binary,Pulmonic Valve,PV mildly calcified,pulmonic valve mildly calcified,,1
+PV_mildly_reduced_excursion,binary,Pulmonic Valve,PV mildly reduced excursion,pulmonic valve mildly reduced excursion,,1
+PV_mildly_thickened,binary,Pulmonic Valve,PV mildly thickened,pulmonic valve mildly thickened,,1
+PV_moderately_calcified,binary,Pulmonic Valve,PV moderately calcified,pulmonic valve moderately calcified,,1
+PV_moderately_reduced_excursion,binary,Pulmonic Valve,PV moderately reduced excursion,pulmonic valve moderately reduced excursion,,1
+PV_moderately_thickened,binary,Pulmonic Valve,PV moderately thickened,pulmonic valve moderately thickened,,1
+PV_not_well_seen,binary,Pulmonic Valve,PV not well seen,pulmonic valve not well seen,,1
+PV_prosthetic,binary,Pulmonic Valve,PV prosthetic,pulmonic valve prosthetic,,1
+PV_reduced_excursion,binary,Pulmonic Valve,PV reduced excursion,pulmonic valve reduced excursion,,1
+PV_rocking,binary,Pulmonic Valve,PV rocking,pulmonic valve rocking,,1
+PV_severely_calcified,binary,Pulmonic Valve,PV severely calcified,pulmonic valve severely calcified,,1
+PV_severely_reduced_excursion,binary,Pulmonic Valve,PV severely reduced excursion,pulmonic valve severely reduced excursion,,1
+PV_severely_thickened,binary,Pulmonic Valve,PV severely thickened,pulmonic valve severely thickened,,1
+PV_supravalvular_stenosis,binary,Pulmonic Valve,PV supravalvular stenosis,pulmonic valve supravalvular stenosis,,1
+PV_thickened,binary,Pulmonic Valve,PV thickened,pulmonic valve thickened,,1
+PV_thrombus,binary,Pulmonic Valve,PV thrombus,pulmonic valve thrombus,,1
+PV_vegetation,binary,Pulmonic Valve,PV vegetation,pulmonic valve vegetation,,1
+PV_well_seated,binary,Pulmonic Valve,PV well seated,pulmonic valve well seated,,1
+critical_PS,binary,Pulmonic Valve,critical PS,critical pulmonic stenosis,,1
+mild_PR,binary,Pulmonic Valve,mild PR,mild pulmonic regurgitation,,1
+mild_PS,binary,Pulmonic Valve,mild PS,mild pulmonic stenosis,,1
+mild_to_moderate_PR,binary,Pulmonic Valve,mild to moderate PR,mild to moderate pulmonic regurgitation,,1
+mild_to_moderate_PS,binary,Pulmonic Valve,mild to moderate PS,mild to moderate pulmonic stenosis,,1
+moderate_PR,binary,Pulmonic Valve,moderate PR,moderate pulmonic regurgitation,,1
+moderate_PS,binary,Pulmonic Valve,moderate PS,moderate pulmonic stenosis,,1
+moderate_to_severe_PR,binary,Pulmonic Valve,moderate to severe PR,moderate to severe pulmonic regurgitation,,1
+moderate_to_severe_PS,binary,Pulmonic Valve,moderate to severe PS,moderate to severe pulmonic stenosis,,1
+no_PR,binary,Pulmonic Valve,no PR,no pulmonic regurgitation,,1
+no_PS,binary,Pulmonic Valve,no PS,no pulmonic stenosis,,1
+physiologic_PR,binary,Pulmonic Valve,physiologic PR,physiologic pulmonic regurgitation,,1
+severe_PR,binary,Pulmonic Valve,severe PR,severe pulmonic regurgitation,,1
+severe_PS,binary,Pulmonic Valve,severe PS,severe pulmonic stenosis,,1
+torrential_PR,binary,Pulmonic Valve,torrential PR,torrential pulmonic regurgitation,,1
+Ebstein,binary,Tricuspid Valve,Ebstein,Ebstein,,1
+TR,binary,Tricuspid Valve,TR,tricuspid regurgitation,,1
+TR_central,binary,Tricuspid Valve,TR central,tricuspid regurgitation central,,1
+TR_dome,binary,Tricuspid Valve,TR dome,tricuspid regurgitation dome,,1
+TR_eccentric,binary,Tricuspid Valve,TR eccentric,tricuspid regurgitation eccentric,,1
+TR_freewall,binary,Tricuspid Valve,TR freewall,tricuspid regurgitation freewall,,1
+TR_holosystolic,binary,Tricuspid Valve,TR holosystolic,tricuspid regurgitation holosystolic,,1
+TR_late_systolic,binary,Tricuspid Valve,TR late systolic,tricuspid regurgitation late systolic,,1
+TR_septal,binary,Tricuspid Valve,TR septal,tricuspid regurgitation septal,,1
+TR_wall_hugging,binary,Tricuspid Valve,TR wall hugging,tricuspid regurgitation wall hugging,,1
+TS,binary,Tricuspid Valve,TS,tricuspid stenosis,,1
+TTVR,binary,Tricuspid Valve,TTVR,TTVR,,1
+TV_abscess,binary,Tricuspid Valve,TV abscess,tricuspid valve abscess,,1
+TV_annular_dilation,binary,Tricuspid Valve,TV annular dilation,tricuspid valve annular dilation,,1
+TV_annuloplasty,binary,Tricuspid Valve,TV annuloplasty,tricuspid valve annuloplasty,,1
+TV_atresia,binary,Tricuspid Valve,TV atresia,tricuspid valve atresia,,1
+TV_flail,binary,Tricuspid Valve,TV flail,tricuspid valve flail,,1
+TV_flattening,binary,Tricuspid Valve,TV flattening,tricuspid valve flattening,,1
+TV_fused_chordae,binary,Tricuspid Valve,TV fused chordae,tricuspid valve fused chordae,,1
+TV_leaflet_perforation,binary,Tricuspid Valve,TV leaflet perforation,tricuspid valve leaflet perforation,,1
+TV_marantic,binary,Tricuspid Valve,TV marantic,tricuspid valve marantic,,1
+TV_mass,binary,Tricuspid Valve,TV mass,tricuspid valve mass,,1
+TV_mild_red_mobility_anterior,binary,Tricuspid Valve,TV mild red mobility anterior,tricuspid valve mild red mobility anterior,,1
+TV_mild_red_mobility_posterior,binary,Tricuspid Valve,TV mild red mobility posterior,tricuspid valve mild red mobility posterior,,1
+TV_mild_red_mobility_septal,binary,Tricuspid Valve,TV mild red mobility septal,tricuspid valve mild red mobility septal,,1
+TV_mod_red_mobility_anterior,binary,Tricuspid Valve,TV mod red mobility anterior,tricuspid valve mod red mobility anterior,,1
+TV_mod_red_mobility_posterior,binary,Tricuspid Valve,TV mod red mobility posterior,tricuspid valve mod red mobility posterior,,1
+TV_mod_red_mobility_septal,binary,Tricuspid Valve,TV mod red mobility septal,tricuspid valve mod red mobility septal,,1
+TV_myxomatous,binary,Tricuspid Valve,TV myxomatous,tricuspid valve myxomatous,,1
+TV_not_well_seen,binary,Tricuspid Valve,TV not well seen,tricuspid valve not well seen,,1
+TV_prolapse,binary,Tricuspid Valve,TV prolapse,tricuspid valve prolapse,,1
+TV_reduced_mobility,binary,Tricuspid Valve,TV reduced mobility,tricuspid valve reduced mobility,,1
+TV_reduced_mobility_anterior,binary,Tricuspid Valve,TV reduced mobility anterior,tricuspid valve reduced mobility anterior,,1
+TV_reduced_mobility_posterior,binary,Tricuspid Valve,TV reduced mobility posterior,tricuspid valve reduced mobility posterior,,1
+TV_reduced_mobility_septal,binary,Tricuspid Valve,TV reduced mobility septal,tricuspid valve reduced mobility septal,,1
+TV_redundant_chordae,binary,Tricuspid Valve,TV redundant chordae,tricuspid valve redundant chordae,,1
+TV_repair,binary,Tricuspid Valve,TV repair,tricuspid valve repair,,1
+TV_rheumatic,binary,Tricuspid Valve,TV rheumatic,tricuspid valve rheumatic,,1
+TV_rocking,binary,Tricuspid Valve,TV rocking,tricuspid valve rocking,,1
+TV_ruptured_chordae,binary,Tricuspid Valve,TV ruptured chordae,tricuspid valve ruptured chordae,,1
+TV_sev_red_mobility_anterior,binary,Tricuspid Valve,TV sev red mobility anterior,tricuspid valve sev red mobility anterior,,1
+TV_sev_red_mobility_posterior,binary,Tricuspid Valve,TV sev red mobility posterior,tricuspid valve sev red mobility posterior,,1
+TV_sev_red_mobility_septal,binary,Tricuspid Valve,TV sev red mobility septal,tricuspid valve sev red mobility septal,,1
+TV_thrombus,binary,Tricuspid Valve,TV thrombus,tricuspid valve thrombus,,1
+TV_vegetation,binary,Tricuspid Valve,TV vegetation,tricuspid valve vegetation,,1
+TV_well_seated,binary,Tricuspid Valve,TV well seated,tricuspid valve well seated,,1
+critical_TS,binary,Tricuspid Valve,critical TS,critical tricuspid stenosis,,1
+incomplete_TR_envelope,binary,Tricuspid Valve,incomplete TR envelope,incomplete tricuspid regurgitation envelope,,1
+massive_TR,binary,Tricuspid Valve,massive TR,massive tricuspid regurgitation,,1
+mild_TR,binary,Tricuspid Valve,mild TR,mild tricuspid regurgitation,,1
+mild_TS,binary,Tricuspid Valve,mild TS,mild tricuspid stenosis,,1
+mild_to_moderate_TR,binary,Tricuspid Valve,mild to moderate TR,mild to moderate tricuspid regurgitation,,1
+mild_to_moderate_TS,binary,Tricuspid Valve,mild to moderate TS,mild to moderate tricuspid stenosis,,1
+moderate_TR,binary,Tricuspid Valve,moderate TR,moderate tricuspid regurgitation,,1
+moderate_TS,binary,Tricuspid Valve,moderate TS,moderate tricuspid stenosis,,1
+moderate_to_severe_TR,binary,Tricuspid Valve,moderate to severe TR,moderate to severe tricuspid regurgitation,,1
+moderate_to_severe_TS,binary,Tricuspid Valve,moderate to severe TS,moderate to severe tricuspid stenosis,,1
+no_TR,binary,Tricuspid Valve,no TR,no tricuspid regurgitation,,1
+no_TS,binary,Tricuspid Valve,no TS,no tricuspid stenosis,,1
+prosthetic_TV,binary,Tricuspid Valve,prosthetic TV,prosthetic tricuspid valve,,1
+severe_TR,binary,Tricuspid Valve,severe TR,severe tricuspid regurgitation,,1
+severe_TS,binary,Tricuspid Valve,severe TS,severe tricuspid stenosis,,1
+torrential_TR,binary,Tricuspid Valve,torrential TR,torrential tricuspid regurgitation,,1
+trace_TR,binary,Tricuspid Valve,trace TR,trace tricuspid regurgitation,,1
+Pericardial_effusion,binary,Pericardium,Pericardial effusion,Pericardial effusion,,1
+Pericardial_effusion_large,binary,Pericardium,Pericardial effusion large,Pericardial effusion large,,1
+Pericardial_effusion_medium,binary,Pericardium,Pericardial effusion medium,Pericardial effusion medium,,1
+Pericardial_effusion_small,binary,Pericardium,Pericardial effusion small,Pericardial effusion small,,1
+Pericardial_effusion_trace,binary,Pericardium,Pericardial effusion trace,Pericardial effusion trace,,1
+congenital_absence,binary,Pericardium,congenital absence,congenital absence,,1
+diastolic_collapse,binary,Pericardium,diastolic collapse,diastolic collapse,,1
+diastolic_collapse_RA,binary,Pericardium,diastolic collapse RA,diastolic collapse right atrium,,1
+diastolic_collapse_RA_mild,binary,Pericardium,diastolic collapse RA mild,diastolic collapse right atrium mild,,1
+diastolic_collapse_RA_moderate,binary,Pericardium,diastolic collapse RA moderate,diastolic collapse right atrium moderate,,1
+diastolic_collapse_RA_severe,binary,Pericardium,diastolic collapse RA severe,diastolic collapse right atrium severe,,1
+diastolic_collapse_RV,binary,Pericardium,diastolic collapse RV,diastolic collapse right ventricle,,1
+diastolic_collapse_RV_mild,binary,Pericardium,diastolic collapse RV mild,diastolic collapse right ventricle mild,,1
+diastolic_collapse_RV_moderate,binary,Pericardium,diastolic collapse RV moderate,diastolic collapse right ventricle moderate,,1
+diastolic_collapse_RV_severe,binary,Pericardium,diastolic collapse RV severe,diastolic collapse right ventricle severe,,1
+effusive_constrictive,binary,Pericardium,effusive constrictive,effusive constrictive,,1
+hemopericardium,binary,Pericardium,hemopericardium,hemopericardium,,1
+impending_tamponade,binary,Pericardium,impending tamponade,impending tamponade,,1
+increased_IP_pressure,binary,Pericardium,increased IP pressure,increased intrapericardial pressure,,1
+pericardial_calcification,binary,Pericardium,pericardial calcification,pericardial calcification,,1
+pericardial_constriction,binary,Pericardium,pericardial constriction,pericardial constriction,,1
+pericardial_cyst,binary,Pericardium,pericardial cyst,pericardial cyst,,1
+pericardial_mass,binary,Pericardium,pericardial mass,pericardial mass,,1
+pericardial_thickening,binary,Pericardium,pericardial thickening,pericardial thickening,,1
+pericardium_not_well_seen,binary,Pericardium,pericardium not well seen,pericardium not well seen,,1
+tamponade,binary,Pericardium,tamponade,tamponade,,1
+tamponade_or_impending,binary,Pericardium,tamponade or impending,tamponade or impending,,1
+PAU,binary,Aorta,PAU,PAU,,1
+PDA,binary,Aorta,PDA,PDA,,1
+SOV_aneurysm,binary,Aorta,SOV aneurysm,SOV aneurysm,,1
+abd_aneurysmal,binary,Aorta,abd aneurysmal,abdominal aorta aneurysmal,,1
+abd_graft_material,binary,Aorta,abd graft material,abdominal aorta graft material,,1
+abd_mildly_dilated,binary,Aorta,abd mildly dilated,abdominal aorta mildly dilated,,1
+abd_moderately_dilated,binary,Aorta,abd moderately dilated,abdominal aorta moderately dilated,,1
+abd_normal_size,binary,Aorta,abd normal size,abdominal aorta normal size,,1
+abd_not_well_seen,binary,Aorta,abd not well seen,abdominal aorta not well seen,,1
+abd_post_procedural_changes,binary,Aorta,abd post procedural changes,abdominal aorta post procedural changes,,1
+abd_post_surgical_changes,binary,Aorta,abd post surgical changes,abdominal aorta post surgical changes,,1
+abd_pseudoaneurysm,binary,Aorta,abd pseudoaneurysm,abdominal aorta pseudoaneurysm,,1
+abd_severely_dilated,binary,Aorta,abd severely dilated,abdominal aorta severely dilated,,1
+abdominal_atherosclerotic,binary,Aorta,abdominal atherosclerotic,abdominal atherosclerotic,,1
+aortic_aneurysm,binary,Aorta,aortic aneurysm,aortic aneurysm,,1
+aortic_pseudoaneurysm,binary,Aorta,aortic pseudoaneurysm,aortic pseudoaneurysm,,1
+arch_aneurysmal,binary,Aorta,arch aneurysmal,aortic arch aneurysmal,,1
+arch_atherosclerotic,binary,Aorta,arch atherosclerotic,aortic arch atherosclerotic,,1
+arch_graft_material,binary,Aorta,arch graft material,aortic arch graft material,,1
+arch_mildly_dilated,binary,Aorta,arch mildly dilated,aortic arch mildly dilated,,1
+arch_moderately_dilated,binary,Aorta,arch moderately dilated,aortic arch moderately dilated,,1
+arch_normal_size,binary,Aorta,arch normal size,aortic arch normal size,,1
+arch_not_well_seen,binary,Aorta,arch not well seen,aortic arch not well seen,,1
+arch_post_procedural_changes,binary,Aorta,arch post procedural changes,aortic arch post procedural changes,,1
+arch_post_surgical_changes,binary,Aorta,arch post surgical changes,aortic arch post surgical changes,,1
+arch_pseudoaneurysm,binary,Aorta,arch pseudoaneurysm,aortic arch pseudoaneurysm,,1
+arch_severely_dilated,binary,Aorta,arch severely dilated,aortic arch severely dilated,,1
+ascending_aneurysmal,binary,Aorta,ascending aneurysmal,ascending aneurysmal,,1
+ascending_atherosclerotic,binary,Aorta,ascending atherosclerotic,ascending atherosclerotic,,1
+ascending_graft_material,binary,Aorta,ascending graft material,ascending graft material,,1
+ascending_mildly_dilated,binary,Aorta,ascending mildly dilated,ascending mildly dilated,,1
+ascending_moderately_dilated,binary,Aorta,ascending moderately dilated,ascending moderately dilated,,1
+ascending_normal_size,binary,Aorta,ascending normal size,ascending normal size,,1
+ascending_not_well_seen,binary,Aorta,ascending not well seen,ascending not well seen,,1
+ascending_post_procedural_changes,binary,Aorta,ascending post procedural changes,ascending post procedural changes,,1
+ascending_post_surgical_changes,binary,Aorta,ascending post surgical changes,ascending post surgical changes,,1
+ascending_pseudoaneurysm,binary,Aorta,ascending pseudoaneurysm,ascending pseudoaneurysm,,1
+ascending_severely_dilated,binary,Aorta,ascending severely dilated,ascending severely dilated,,1
+coarctation,binary,Aorta,coarctation,coarctation,,1
+descending_aneurysmal,binary,Aorta,descending aneurysmal,descending aneurysmal,,1
+descending_atherosclerotic,binary,Aorta,descending atherosclerotic,descending atherosclerotic,,1
+descending_graft_material,binary,Aorta,descending graft material,descending graft material,,1
+descending_mildly_dilated,binary,Aorta,descending mildly dilated,descending mildly dilated,,1
+descending_moderately_dilated,binary,Aorta,descending moderately dilated,descending moderately dilated,,1
+descending_normal_size,binary,Aorta,descending normal size,descending normal size,,1
+descending_not_well_seen,binary,Aorta,descending not well seen,descending not well seen,,1
+descending_post_procedural_changes,binary,Aorta,descending post procedural changes,descending post procedural changes,,1
+descending_post_surgical_changes,binary,Aorta,descending post surgical changes,descending post surgical changes,,1
+descending_pseudoaneurysm,binary,Aorta,descending pseudoaneurysm,descending pseudoaneurysm,,1
+descending_severely_dilated,binary,Aorta,descending severely dilated,descending severely dilated,,1
+dissection,binary,Aorta,dissection,dissection,,1
+false_lumen,binary,Aorta,false lumen,false lumen,,1
+holodiastolic_FR_abdominal,binary,Aorta,holodiastolic FR abdominal,holodiastolic FR abdominal,,1
+holodiastolic_FR_descending,binary,Aorta,holodiastolic FR descending,holodiastolic FR descending,,1
+intramural_hematoma,binary,Aorta,intramural hematoma,intramural hematoma,,1
+root_aneurysmal,binary,Aorta,root aneurysmal,root aneurysmal,,1
+root_atherosclerotic,binary,Aorta,root atherosclerotic,root atherosclerotic,,1
+root_effacement_STJ,binary,Aorta,root effacement STJ,root effacement STJ,,1
+root_graft_material,binary,Aorta,root graft material,root graft material,,1
+root_mildly_dilated,binary,Aorta,root mildly dilated,root mildly dilated,,1
+root_moderately_dilated,binary,Aorta,root moderately dilated,root moderately dilated,,1
+root_normal_size,binary,Aorta,root normal size,root normal size,,1
+root_not_well_seen,binary,Aorta,root not well seen,root not well seen,,1
+root_post_procedural_changes,binary,Aorta,root post procedural changes,root post procedural changes,,1
+root_post_surgical_changes,binary,Aorta,root post surgical changes,root post surgical changes,,1
+root_pseudoaneurysm,binary,Aorta,root pseudoaneurysm,root pseudoaneurysm,,1
+root_severely_dilated,binary,Aorta,root severely dilated,root severely dilated,,1
+IAS_not_well_seen,binary,Interatrial Septum,IAS not well seen,interatrial septum not well seen,,1
+ASD,binary,Interatrial Septum,ASD,atrial septal defect,,1
+Amplatzer,binary,Interatrial Septum,Amplatzer,Amplatzer,,1
+IAS_closure_device,binary,Interatrial Septum,IAS closure device,interatrial septum closure device,,1
+lipomatous_hypertrophy,binary,Interatrial Septum,lipomatous hypertrophy,lipomatous hypertrophy,,1
+IVC_not_well_seen,binary,IVC / SVC / Misc.,IVC not well seen,inferior vena cava not well seen,,1
+SVC_not_well_seen,binary,IVC / SVC / Misc.,SVC not well seen,superior vena cava not well seen,,1
+ascites,binary,IVC / SVC / Misc.,ascites,ascites,,1
+pleural_effusion,binary,IVC / SVC / Misc.,pleural effusion,pleural effusion,,1
+pleural_effusion_left,binary,IVC / SVC / Misc.,pleural effusion left,pleural effusion left,,1
+pleural_effusion_right,binary,IVC / SVC / Misc.,pleural effusion right,pleural effusion right,,1
+CS_pacemaker_ICD_lead,binary,IVC / SVC / Misc.,CS pacemaker ICD lead,coronary sinus pacemaker implantable cardioverter-defibrillator lead,,1
+IVC_SVC_thrombus,binary,IVC / SVC / Misc.,IVC SVC thrombus,inferior vena cava superior vena cava thrombus,,1
+IVC_thrombus,binary,IVC / SVC / Misc.,IVC thrombus,inferior vena cava thrombus,,1
+SVC_thrombus,binary,IVC / SVC / Misc.,SVC thrombus,superior vena cava thrombus,,1
+dilated_CS,binary,IVC / SVC / Misc.,dilated CS,dilated coronary sinus,,1
+hepatic_vein_flow_blunting,binary,IVC / SVC / Misc.,hepatic vein flow blunting,hepatic vein flow blunting,,1
+hepatic_vein_systolic_FR,binary,IVC / SVC / Misc.,hepatic vein systolic FR,hepatic vein systolic FR,,1
+normal_hepatic_vein_flow,binary,IVC / SVC / Misc.,normal hepatic vein flow,normal hepatic vein flow,,1
+persistent_left_SVC,binary,IVC / SVC / Misc.,persistent left SVC,persistent left superior vena cava,,1
+BiVAD,binary,Global,Bi VAD,Bi VAD,,1
+CMP_Chagas,binary,Global,CMP Chagas,cardiomyopathy Chagas,,1
+CMP_Fabry,binary,Global,CMP Fabry,cardiomyopathy Fabry,,1
+CMP_Takotsubo,binary,Global,CMP Takotsubo,cardiomyopathy Takotsubo,,1
+CMP_amyloid,binary,Global,CMP amyloid,cardiomyopathy amyloid,,1
+CMP_endomyocardial_fibrosis,binary,Global,CMP endomyocardial fibrosis,cardiomyopathy endomyocardial fibrosis,,1
+CMP_eosinophilic,binary,Global,CMP eosinophilic,cardiomyopathy eosinophilic,,1
+CMP_hemochromatosis,binary,Global,CMP hemochromatosis,cardiomyopathy hemochromatosis,,1
+CMP_infiltrative,binary,Global,CMP infiltrative,cardiomyopathy infiltrative,,1
+CMP_noncompaction,binary,Global,CMP noncompaction,cardiomyopathy noncompaction,,1
+CMP_peripartum,binary,Global,CMP peripartum,cardiomyopathy peripartum,,1
+CMP_restrictive,binary,Global,CMP restrictive,cardiomyopathy restrictive,,1
+CMP_sarcoid,binary,Global,CMP sarcoid,cardiomyopathy sarcoid,,1
+ECMO,binary,Global,ECMO,ECMO,,1
+IABP,binary,Global,IABP,IABP,,1
+Impella,binary,Global,Impella,Impella,,1
+LVAD,binary,Global,LVAD,LVAD,,1
+Mass,binary,Global,Mass,Mass,,1
+OHT,binary,Global,OHT,orthotopic heart transplant,,1
+PE_mentioned,binary,Global,PE mentioned,PE mentioned,,1
+Papillary_fibroelastoma,binary,Global,Papillary fibroelastoma,Papillary fibroelastoma,,1
+RVAD,binary,Global,RVAD,RVAD,,1
+TandemHeart,binary,Global,Tandem Heart,Tandem Heart,,1
+abscess,binary,Global,abscess,abscess,,1
+any_myxoma,binary,Global,any myxoma,any myxoma,,1
+carcinoid,binary,Global,carcinoid,carcinoid,,1
+leaflet_perforation,binary,Global,leaflet perforation,leaflet perforation,,1
+rheumatic,binary,Global,rheumatic,rheumatic,,1
+ultrasound_contrast,binary,Global,ultrasound contrast,ultrasound contrast,,1
+vegetation,binary,Global,vegetation,vegetation,,1
+LASystolicDiameterLX,regression,Left Atrium,LA Systolic Diameter LX,left atrium Systolic Diameter LX,cm,1
+LAVolumeIndex,regression,Left Atrium,LA Volume Index,left atrium Volume Index,mL/m^2,1
+EstimatedLVEjectionFra,regression,Left Ventricle,Estimated LV Ejection Fra,Estimated left ventricle Ejection Fra,%,1
+IVSDiastolicThickness,regression,Left Ventricle,IVS Diastolic Thickness,interventricular septum Diastolic Thickness,cm,1
+LVA_LateralVelocity,regression,Left Ventricle,LVA Lateral Velocity,LVA Lateral Velocity,cm/s,1
+LVA_SeptalVelocity,regression,Left Ventricle,LVA Septal Velocity,LVA Septal Velocity,cm/s,1
+LVDiastolicDiameterPLA,regression,Left Ventricle,LV Diastolic Diameter PLA,left ventricle Diastolic Diameter parasternal long axis,cm,1
+LVE_LateralVelocity,regression,Left Ventricle,LVE Lateral Velocity,LVE Lateral Velocity,cm/s,1
+LVE_SeptalVelocity,regression,Left Ventricle,LVE Septal Velocity,LVE Septal Velocity,cm/s,1
+LVEjectionFraction,regression,Left Ventricle,LV Ejection Fraction,left ventricle Ejection Fraction,%,1
+LVEjectionFractionMOD,regression,Left Ventricle,LV Ejection Fraction MOD,left ventricle Ejection Fraction MOD,%,1
+LVOTCardiacOutput,regression,Left Ventricle,LVOT Cardiac Output,left ventricular outflow tract Cardiac Output,mL/min,1
+LVOTDiameter,regression,Left Ventricle,LVOT Diameter,left ventricular outflow tract Diameter,cm,1
+LVOTMeanGradient,regression,Left Ventricle,LVOT Mean Gradient,left ventricular outflow tract Mean Gradient,mmHg,1
+LVOTMeanVelocity,regression,Left Ventricle,LVOT Mean Velocity,left ventricular outflow tract Mean Velocity,cm/s,1
+LVOTPeakGradient,regression,Left Ventricle,LVOT Peak Gradient,left ventricular outflow tract Peak Gradient,mmHg,1
+LVOTPeakVelocity,regression,Left Ventricle,LVOT Peak Velocity,left ventricular outflow tract Peak Velocity,cm/s,1
+LVOTStrokeVolume,regression,Left Ventricle,LVOT Stroke Volume,left ventricular outflow tract Stroke Volume,mL,1
+LVOTVelocityTimeIntegr,regression,Left Ventricle,LVOT Velocity Time Integr,left ventricular outflow tract Velocity Time Integr,cm,1
+LVPWDiastolicThickness,regression,Left Ventricle,LVPW Diastolic Thickness,LVPW Diastolic Thickness,cm,1
+LVRelativeWallThicknes,regression,Left Ventricle,LV Relative Wall Thicknes,left ventricle Relative Wall Thicknes,-,1
+LVSystolicDiameterPLAX,regression,Left Ventricle,LV Systolic Diameter PLAX,left ventricle Systolic Diameter parasternal long axis,cm,1
+MitralEToLVE_Lateral,regression,Left Ventricle,Mitral E To LVE Lateral,Mitral E To LVE Lateral,-,1
+MitralEToLVE_Septal,regression,Left Ventricle,Mitral E To LVE Septal,Mitral E To LVE Septal,-,1
+AIDecelerationSlope,regression,Aortic Valve,AI Deceleration Slope,aortic insufficiency Deceleration Slope,cm/s^2,1
+AIPeakGradient,regression,Aortic Valve,AI Peak Gradient,aortic insufficiency Peak Gradient,mmHg,1
+AIPeakVelocity,regression,Aortic Valve,AI Peak Velocity,aortic insufficiency Peak Velocity,cm/s,1
+AIPressureHalfTime,regression,Aortic Valve,AI Pressure Half Time,aortic insufficiency Pressure Half Time,ms,1
+AVAreaContEqPk,regression,Aortic Valve,AV Area Cont Eq Pk,aortic valve Area Cont Eq Pk,cm^2,1
+AVAreaContEqVti,regression,Aortic Valve,AV Area Cont Eq Vti,aortic valve Area Cont Eq Vti,cm^2,1
+AVMeanGradient,regression,Aortic Valve,AV Mean Gradient,aortic valve Mean Gradient,mmHg,1
+AVMeanVelocity,regression,Aortic Valve,AV Mean Velocity,aortic valve Mean Velocity,cm/s,1
+AVPeakGradient,regression,Aortic Valve,AV Peak Gradient,aortic valve Peak Gradient,mmHg,1
+AVPeakVelocity,regression,Aortic Valve,AV Peak Velocity,aortic valve Peak Velocity,cm/s,1
+AVVelocityTimeIntegral,regression,Aortic Valve,AV Velocity Time Integral,aortic valve Velocity Time Integral,cm,1
+MREROPISA,regression,Mitral Valve,MREROPISA,MREROPISA,cm^2,1
+MRPeakGradient,regression,Mitral Valve,MR Peak Gradient,mitral regurgitation Peak Gradient,mmHg,1
+MRPeakVelocity,regression,Mitral Valve,MR Peak Velocity,mitral regurgitation Peak Velocity,cm/s,1
+MVDecelerationTime,regression,Mitral Valve,MV Deceleration Time,mitral valve Deceleration Time,ms,1
+MitralAPointVelocity,regression,Mitral Valve,Mitral A Point Velocity,Mitral A Point Velocity,cm/s,1
+MitralEPointVelocity,regression,Mitral Valve,Mitral E Point Velocity,Mitral E Point Velocity,cm/s,1
+MitralEToARatio,regression,Mitral Valve,Mitral E To A Ratio,Mitral E To A Ratio,-,1
+RegurgitantVolumePIS,regression,Mitral Valve,Regurgitant Volume PIS,Regurgitant Volume PIS,mL,1
+TAPSE_consolidated,regression,Right Ventricle,TAPSE consolidated,tricuspid annular plane systolic excursion consolidated,cm,1
+PVMeanGradient,regression,Pulmonic Valve,PV Mean Gradient,pulmonic valve Mean Gradient,mmHg,1
+PVPeakGradient,regression,Pulmonic Valve,PV Peak Gradient,pulmonic valve Peak Gradient,mmHg,1
+PVPeakVelocity,regression,Pulmonic Valve,PV Peak Velocity,pulmonic valve Peak Velocity,cm/s,1
+PVVelocityTimeIntegral,regression,Pulmonic Valve,PV Velocity Time Integral,pulmonic valve Velocity Time Integral,cm,1
+RVOTPeakGradient,regression,Pulmonic Valve,RVOT Peak Gradient,right ventricular outflow tract Peak Gradient,mmHg,1
+RVOTPeakVelocity,regression,Pulmonic Valve,RVOT Peak Velocity,right ventricular outflow tract Peak Velocity,cm/s,1
+RVOTVelocityTimeIntegr,regression,Pulmonic Valve,RVOT Velocity Time Integr,right ventricular outflow tract Velocity Time Integr,cm,1
+PASP_consolidated,regression,Tricuspid Valve,PASP consolidated,pulmonary artery systolic pressure consolidated,mmHg,1
+TRPeakGradient,regression,Tricuspid Valve,TR Peak Gradient,tricuspid regurgitation Peak Gradient,mmHg,1
+TRPeakVelocity,regression,Tricuspid Valve,TR Peak Velocity,tricuspid regurgitation Peak Velocity,cm/s,1
+TVMeanGradient,regression,Tricuspid Valve,TV Mean Gradient,tricuspid valve Mean Gradient,mmHg,1
+TVMeanVelocity,regression,Tricuspid Valve,TV Mean Velocity,tricuspid valve Mean Velocity,cm/s,1
+TVPeakGradient,regression,Tricuspid Valve,TV Peak Gradient,tricuspid valve Peak Gradient,mmHg,1
+TVPeakVelocity,regression,Tricuspid Valve,TV Peak Velocity,tricuspid valve Peak Velocity,cm/s,1
+AbdominalAortaDiameter,regression,Aorta,Abdominal Aorta Diameter,Abdominal Aorta Diameter,cm,1
+AortaAtSinotubularDiam,regression,Aorta,Aorta At Sinotubular Diam,Aorta At Sinotubular Diam,cm,1
+AortaAtSinusesDiameter,regression,Aorta,Aorta At Sinuses Diameter,Aorta At Sinuses Diameter,cm,1
+AorticAnnulusDiameter,regression,Aorta,Aortic Annulus Diameter,Aortic Annulus Diameter,cm,1
+AorticRootDiameter,regression,Aorta,Aortic Root Diameter,Aortic Root Diameter,cm,1
+AscendingAortaDiameter,regression,Aorta,Ascending Aorta Diameter,Ascending Aorta Diameter,cm,1
+RAP_from_text,regression,IVC / SVC / Misc.,RAP from text,RAP from text,mmHg,1
+RightAtrialPressure,regression,IVC / SVC / Misc.,Right Atrial Pressure,Right Atrial Pressure,mmHg,1
+Gender_numeric,binary,Global,Gender,gender,,0
+Age_aggregated_90,regression,Global,Age aggregated 90,age,years,0
+HR_numeric,regression,Global,HR,heart rate,bpm,0
+SBP_posthoc,regression,Global,SBP,systolic blood pressure,mmHg,0
+DBP_posthoc,regression,Global,DBP,diastolic blood pressure,mmHg,0
