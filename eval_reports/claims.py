@@ -41,7 +41,7 @@ def load_constraints():
     return json.load(open(os.path.join(RES, "finding_implications.json")))
 
 
-# clinical priority of each finding, assigned by a senior cardiologist (1 high, 2 medium, 3 low, 4 not needed)
+# clinical priority of each finding, assigned by a senior cardiologist (1 high, 2 medium, 3 low, 4 not prioritized)
 PRIORITY_WEIGHT = {1: 3.0, 2: 2.0, 3: 1.0, 4: 0.0}
 
 

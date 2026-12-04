@@ -98,7 +98,7 @@ The metrics read three files in `resources/`. Replace them to score reports agai
 |---|---|
 | `findings.csv` | the 604 findings of EchoRG: `task, task_type, section, display_name, phrase, unit, in_report` |
 | `finding_implications.json` | relations between findings, see below |
-| `finding_priority.csv` | `task_name, clinician_priority` (1 high, 2 medium, 3 low, 4 not needed), assigned by a cardiologist |
+| `finding_priority.csv` | `task_name, clinician_priority` (1 high, 2 medium, 3 low, 4 not prioritized), assigned by a cardiologist |
 
 The metrics use the 599 findings that a report can state (`in_report = 1`). The other five are sex, age, heart rate
 and systolic and diastolic blood pressure.
