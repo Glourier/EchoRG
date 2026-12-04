@@ -1,6 +1,9 @@
 # EchoRG: Anatomy-Aware Echo Interpretation and Grounded Report Generation
 
-Official repository of the paper "EchoRG: Anatomy-Aware Echo Interpretation and Grounded Report Generation".
+[![arXiv](https://img.shields.io/badge/arXiv-2612.04843-b31b1b.svg)](https://arxiv.org/abs/2612.04843)
+
+Official repository of the paper
+"[EchoRG: Anatomy-Aware Echo Interpretation and Grounded Report Generation](https://arxiv.org/abs/2612.04843)".
 
 ## Abstract
 
@@ -125,11 +128,12 @@ python eval_findings/mimic_iv_echo.py --mimic_dir <mimic-iv-echo/1.0.1> --preds 
 ## Citation
 
 ```bibtex
-@misc{ge2026echorg,
-  title  = {{EchoRG}: Anatomy-Aware Echo Interpretation and Grounded Report Generation},
-  author = {Ge, Yuyan and Kinfu, Kaleab A. and Haeffele, Benjamin D. and Sarmiento Bustamante, Mateo and
-            Tavolinejad, Hamed and Chirinos, Julio A. and Vidal, Ren{\'e}},
-  year   = {2026}
+@article{ge2026echorg,
+  title   = {{EchoRG}: Anatomy-Aware Echo Interpretation and Grounded Report Generation},
+  author  = {Ge, Yuyan and Kinfu, Kaleab A. and Haeffele, Benjamin D. and Sarmiento Bustamante, Mateo and
+             Tavolinejad, Hamed and Chirinos, Julio A. and Vidal, Ren{\'e}},
+  journal = {arXiv preprint arXiv:2612.04843},
+  year    = {2026}
 }
 ```
 

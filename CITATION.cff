@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "EchoRG: Anatomy-Aware Echo Interpretation and Grounded Report Generation"
+authors:
+  - family-names: Ge
+    given-names: Yuyan
+  - family-names: Kinfu
+    given-names: Kaleab A.
+  - family-names: Haeffele
+    given-names: Benjamin D.
+  - family-names: Sarmiento Bustamante
+    given-names: Mateo
+  - family-names: Tavolinejad
+    given-names: Hamed
+  - family-names: Chirinos
+    given-names: Julio A.
+  - family-names: Vidal
+    given-names: René
+preferred-citation:
+  type: article
+  title: "EchoRG: Anatomy-Aware Echo Interpretation and Grounded Report Generation"
+  authors:
+    - family-names: Ge
+      given-names: Yuyan
+    - family-names: Kinfu
+      given-names: Kaleab A.
+    - family-names: Haeffele
+      given-names: Benjamin D.
+    - family-names: Sarmiento Bustamante
+      given-names: Mateo
+    - family-names: Tavolinejad
+      given-names: Hamed
+    - family-names: Chirinos
+      given-names: Julio A.
+    - family-names: Vidal
+      given-names: René
+  journal: "arXiv preprint arXiv:2612.04843"
+  year: 2026
+  url: "https://arxiv.org/abs/2612.04843"
